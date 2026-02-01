@@ -1,0 +1,1206 @@
+[
+    {
+        "id": 1,
+        "query": "I want to study how tumor-associated macrophages (TAMs) promote tumor angiogenesis through metabolic reprogramming. Please design a comprehensive analytical workflow.",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from single-cell RNA sequencing to spatial transcriptomics, metabolic modeling, and validation experiments. Each step builds on the previous one, creating a coherent narrative to study TAM-driven angiogenesis. However, the workflow could benefit from a more explicit integration of the metabolic reprogramming findings with angiogenesis-specific pathways, as this connection is central to the research question.",
+                    "tools_comment": "While the tools recommended (e.g., Seurat, SCENIC, cobra) are robust and widely used, they are not the most cutting-edge or phenotype-specific for TME studies. The workflow lacks mention of advanced tools like SpaPheno, scPER, or BeyondCell, which are specifically designed to link spatial or cellular states to phenotypes like angiogenesis. Including such tools would enhance the precision and relevance of the analysis.",
+                    "feasibility_comment": "The proposed validation methods, including immunohistochemistry and 3D co-culture models, are appropriate and feasible for confirming computational findings. However, the workflow could be strengthened by suggesting more advanced validation techniques, such as multiplex immunofluorescence (mIF) for spatial validation or CRISPR screens to functionally validate metabolic pathways. These would provide deeper insights into the biological mechanisms."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous, transitioning seamlessly from hypothesis generation to experimental validation and computational analysis. It effectively integrates multi-omics data (metabolomics, transcriptomics, proteomics) with functional assays to study TAM-driven angiogenesis. The inclusion of co-culture systems, metabolic flux analysis, and in vivo models ensures a comprehensive approach to understanding the biological mechanisms. However, the workflow could benefit from explicitly linking the computational predictions to specific tumor phenotypes, such as survival or drug response, to strengthen its translational relevance.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like DESeq2, edgeR, MetaboAnalyst, and Cytoscape, which are appropriate for the described analyses. However, it lacks mention of cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which could enhance the ability to map TAM metabolic states to tumor phenotypes. For example, SpaPheno could be used to spatially resolve TAM-driven angiogenesis, and scPER could align TAM subtypes with angiogenic phenotypes. Including such tools would elevate the workflow's sophistication and phenotype-mapping capabilities.",
+                    "feasibility_comment": "The proposed validation experiments, including CRISPR/Cas9 interventions, metabolic inhibitors, and in vivo models, are scientifically sound and feasible. The use of orthotopic and syngeneic tumor models ensures translational relevance. The inclusion of ethical considerations and reproducibility measures further strengthens the feasibility of the workflow. However, the validation plan could be enhanced by proposing specific wet-lab experiments to directly test computational predictions, such as spatial transcriptomics or multiplex immunofluorescence (mIF) to validate TAM-endothelial interactions."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from sample collection to functional assays and data analysis. It effectively integrates multiple omics layers (metabolomics, transcriptomics, proteomics) to study TAMs' role in angiogenesis. However, it lacks a clear focus on spatial context, which is critical for understanding TAMs' interactions within the tumor microenvironment. Additionally, the narrative could benefit from explicitly linking each step to the overarching goal of identifying metabolic reprogramming mechanisms driving angiogenesis.",
+                    "tools_comment": "The workflow recommends robust mainstream tools (e.g., XCMS, MetaboAnalyst, DESeq2, Cytoscape) for data analysis, which are appropriate but not specialized for TME-specific phenotype mapping. It does not mention state-of-the-art tools like SpaPheno, scPER, or TiRank, which could provide deeper insights into spatial and cellular interactions influencing angiogenesis. Incorporating such tools would enhance the workflow's ability to connect TAM metabolic states with angiogenic phenotypes.",
+                    "feasibility_comment": "The proposed experimental design is feasible and includes well-established techniques like metabolomics, RNA-seq, and in vitro/in vivo angiogenesis assays. The inclusion of CRISPR and metabolic inhibitors for functional validation is a strength. However, the workflow could benefit from suggesting advanced validation methods, such as multiplex immunofluorescence (mIF) to spatially validate TAM-angiogenesis interactions or organoid models to mimic the tumor microenvironment more accurately."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, transitioning seamlessly from experimental design to multi-omics analysis, mechanistic validation, and translational applications. It effectively integrates spatial and single-cell technologies to study TAM metabolic reprogramming and its impact on angiogenesis. The inclusion of both in vivo and in vitro models, along with a focus on metabolic pathways and angiogenesis assays, ensures a comprehensive approach. However, the workflow could benefit from a more explicit discussion of how the computational integration directly informs therapeutic strategies.",
+                    "tools_comment": "The workflow recommends a robust set of tools and technologies, including cutting-edge spatial and single-cell omics platforms (e.g., 10x Visium, GeoMx DSP, 10x Multiome, SCENITH). While these are highly appropriate for the task, the response could have further strengthened its score by explicitly mentioning TME-specific tools like SpaPheno or TiRank for spatial biomarker discovery or phenotype mapping. The use of CellPhoneDB for TAM-endothelial communication is a strong choice, but the inclusion of more specialized tools for metabolic-phenotype integration would elevate the recommendation.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear experimental and computational steps that align with current capabilities in the field. The validation strategies, including isotope tracing, angiogenesis assays, and phospho-proteomics, are well-suited to the biological questions. The inclusion of therapeutic testing and biomarker development adds translational value. However, the timeline is ambitious, particularly for the multi-omics data integration and mechanistic validation phases, which may require more time depending on the complexity of the data and model systems."
+                }
+            }
+        }
+    },
+    {
+        "id": 2,
+        "query": "How can I identify the key transcription factor regulatory networks that drive the polarization of macrophages from an M1 to an M2-like phenotype specifically in the lung cancer microenvironment?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from single-cell RNA-seq data processing to gene regulatory network inference, spatial transcriptomics, and experimental validation. However, the narrative could be improved by explicitly linking each step to the specific biological question of macrophage polarization in the lung cancer microenvironment. For example, the rationale for using spatial transcriptomics could be more tightly integrated with the need to understand spatial cues influencing M1/M2 polarization.",
+                    "tools_comment": "The recommended tools, such as SCENIC and pyscenic, are robust for gene regulatory network inference but are not the most cutting-edge for TME-specific phenotype mapping. Tools like SpaPheno or scPER, which are designed to link spatial or cellular states to phenotypes, would have been more appropriate for this task. Additionally, while Cottrazm is mentioned for spatial transcriptomics, its utility in identifying transcription factor networks in the TME is not well justified. The workflow lacks mention of tools like BeyondCell or TiRank, which could provide deeper insights into phenotype-specific regulatory mechanisms.",
+                    "feasibility_comment": "The proposed experimental validation methods, such as 3D tumor-immune-stromal co-culture models and immune niche reconstruction in mice, are scientifically sound and feasible. These approaches are well-suited for validating transcription factor roles in macrophage polarization. However, the workflow could benefit from a more detailed discussion on how specific transcription factors or networks identified computationally would be prioritized for validation, ensuring a clear link between computational predictions and experimental design."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is scientifically rigorous and logically transitions from sample collection to high-level phenotype association. It incorporates a multi-omics approach (scRNA-seq, ATAC-seq, ChIP-seq, proteomics, and DNA methylation) to comprehensively study transcription factor (TF) regulatory networks. The inclusion of both in vitro and in vivo validation steps ensures a robust pipeline. However, the workflow could benefit from explicitly linking the computational tools to specific biological questions, such as how inferred TF networks directly impact macrophage polarization in the lung cancer microenvironment.",
+                    "tools_comment": "The workflow recommends robust and widely used tools like ARACNe, SCENIC, and WGCNA for regulatory network inference and co-expression analysis. However, it lacks mention of cutting-edge, TME-specific tools like SpaPheno or scPER, which could enhance the identification of spatially resolved or phenotype-specific TF networks. Including such tools would elevate the workflow's ability to map TF activity to macrophage polarization within the spatial context of the lung cancer microenvironment.",
+                    "feasibility_comment": "The proposed validation steps, including CRISPR/Cas9, ChIP-qPCR, and in vivo mouse models, are scientifically sound and feasible. The integration of patient data from TCGA or GEO for clinical correlation strengthens the translational potential of the findings. The workflow also considers therapeutic targeting, which adds significant value. However, the feasibility of integrating all these steps within a single study might be challenging due to resource and time constraints, which should be acknowledged."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from sample collection to high-level biological insights. It appropriately integrates transcriptomic analysis, transcription factor identification, and validation steps. However, it lacks a clear explanation of how the identified transcription factors will be linked to specific tumor phenotypes, such as survival or drug response, which is critical for translational relevance.",
+                    "tools_comment": "The suggested tools (e.g., DESeq2, WGCNA, ARACNe, GENIE3) are robust and widely used for transcriptomic and regulatory network analysis. However, the workflow does not recommend cutting-edge, TME-specific tools like SpaPheno, scPER, or Scissor, which could provide deeper insights into the spatial and phenotypic context of macrophage polarization in the lung cancer microenvironment. This omission limits the precision of phenotype mapping.",
+                    "feasibility_comment": "The proposed validation steps, including CRISPR-Cas9, ChIP-seq, and animal models, are scientifically sound and feasible. However, the workflow could benefit from incorporating multiplex immunofluorescence (mIF) or spatial transcriptomics to validate the spatial distribution and functional states of macrophages within the TME, which is critical for understanding their role in lung cancer progression."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, transitioning seamlessly from sample acquisition to high-level phenotype association. The inclusion of multi-omics profiling (RNA-seq, ATAC-seq, proteomics) and their integration to identify transcription factors (TFs) is scientifically coherent. The stepwise approach ensures that each phase builds upon the previous one, culminating in functional validation and therapeutic implications. The biological narrative is consistent, with a clear focus on macrophage polarization in the lung TME.",
+                    "tools_comment": "The response recommends state-of-the-art tools tailored to the task, such as SCENIC for regulon activity analysis, DoRothEA + VIPER for TF activity inference, and motif enrichment tools like HOMER and MEME-ChIP. These tools are highly relevant for identifying TF regulatory networks in the TME. However, while the tools are well-chosen, the response could have mentioned additional TME-specific tools like SpaPheno or TiRank for spatial context analysis, which would have further strengthened the recommendation.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and translationally relevant. The use of both mouse models and human samples ensures robustness and clinical applicability. The validation strategies, including in vitro perturbation, ex vivo co-culture, and in vivo knockout models, are scientifically sound and well-aligned with the research objectives. The inclusion of multiplexed immunofluorescence and spatial transcriptomics adds depth to the validation process, ensuring that the findings are actionable and biologically meaningful."
+                }
+            }
+        }
+    },
+    {
+        "id": 3,
+        "query": "Design a workflow to investigate how macrophages influence the epithelial-mesenchymal transition (EMT) of tumor cells via exosomal communication at the single-cell level.",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from single-cell RNA-seq preprocessing to experimental validation in a coherent manner. Each step builds on the previous one, ensuring a clear progression from data acquisition to hypothesis testing. However, the workflow could benefit from a more explicit integration of spatial transcriptomics earlier in the pipeline to better capture the spatial context of macrophage-tumor interactions, which is critical for understanding exosomal communication.",
+                    "tools_comment": "The tool recommendations are solid but lack cutting-edge, TME-specific tools that are more tailored to the task. While tools like Seurat, Scanpy, and CellPhoneDB are robust and widely used, they are not specialized for deep phenotype mapping or spatially resolved analysis. Tools such as SpaPheno or scPER could have been recommended for identifying spatial biomarkers or aligning cell states with EMT phenotypes. Additionally, the inclusion of Cottrazm is a good step towards spatial analysis, but its application is not fully integrated into the workflow.",
+                    "feasibility_comment": "The proposed experimental validation steps, including exosome isolation, 3D co-culture models, and imaging techniques, are scientifically sound and feasible. These methods are well-suited for validating the computational findings and provide a strong translational aspect to the study. However, the workflow could benefit from a more detailed plan for integrating computational and experimental data, such as using CRISPR screens to validate specific ligand-receptor pairs identified computationally."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental design to high-level phenotype association. It begins with a clear biological question and systematically addresses it through macrophage polarization, exosome isolation, single-cell RNA sequencing, and multi-omics analysis. The inclusion of functional assays and patient-derived samples strengthens the biological narrative and ensures translational relevance. However, the computational modeling step could have been more explicitly tied to the earlier steps, such as integrating spatial transcriptomics or advanced TME-specific tools for deeper insights.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat and Cell Ranger for scRNA-seq analysis, which are appropriate but not cutting-edge for TME-specific phenotype mapping. While the use of bioinformatics tools like Ingenuity Pathway Analysis and Cytoscape is valid, the workflow misses an opportunity to incorporate state-of-the-art tools such as SpaPheno, scPER, or Scissor, which are specifically designed to link cellular states to tumor phenotypes. For example, SpaPheno could have been used to spatially resolve EMT-related biomarkers, and Scissor could have been applied to align scRNA-seq data with clinical outcomes. This omission slightly limits the depth of phenotype-aware insights.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear steps for experimental validation. The use of patient-derived samples and single-cell RNA sequencing ensures biological relevance and translational potential. The functional assays, including gene silencing and pathway inhibition, are well-aligned with the hypothesis and provide a robust framework for validating the findings. The inclusion of multi-omics analysis further enhances the depth of the study. However, the workflow could benefit from a more detailed plan for integrating computational predictions with experimental validation, such as using CRISPR screens to test computationally identified targets."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental design to high-level phenotype association. It begins with a clear hypothesis (macrophage influence on EMT via exosomes) and systematically addresses each component, from exosome isolation to single-cell analysis and mechanistic validation. The inclusion of functional assays, pathway analysis, and in vivo validation ensures a comprehensive approach to understanding the biological phenomenon. However, the workflow could benefit from explicitly linking the single-cell findings to patient survival or drug response outcomes, which would strengthen the translational narrative.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, Monocle, and SCENIC for single-cell analysis, which are appropriate but not cutting-edge for TME-specific phenotype mapping. It lacks mention of specialized tools like SpaPheno, scPER, or BeyondCell, which could provide deeper insights into spatial or cellular phenotypes linked to EMT. For example, SpaPheno could be used to spatially resolve macrophage-tumor interactions, and scPER could align single-cell states with EMT phenotypes. Including such tools would elevate the workflow's sophistication and relevance to TME-specific research.",
+                    "feasibility_comment": "The proposed experimental and validation steps are scientifically sound and feasible. The use of co-culture systems, exosome isolation, and single-cell omics is standard in the field, and the inclusion of functional assays and in vivo models ensures translational relevance. The validation plan, including patient sample analysis and mouse models, is robust and actionable. However, the workflow could explicitly address potential challenges, such as variability in exosome isolation or the complexity of in vivo models, to further enhance its feasibility."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, transitioning seamlessly from experimental design to high-level phenotype association. The inclusion of co-culture systems, exosome characterization, and single-cell multi-omics ensures a comprehensive investigation of macrophage-driven EMT. The integration of spatial transcriptomics and functional validation further strengthens the biological narrative, making the workflow highly coherent and scientifically robust.",
+                    "tools_comment": "The workflow recommends a strong suite of tools, including Seurat, CellChat, and NicheNet, which are well-suited for cell-cell communication and EMT analysis. However, it does not explicitly mention cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could enhance the phenotype mapping and spatial architecture analysis. The rationale for the chosen tools is sound, but the inclusion of more specialized algorithms would elevate the workflow to the highest standard.",
+                    "feasibility_comment": "The proposed validation methods, including live-cell imaging, CRISPRi knockdowns, and in vivo xenograft models, are scientifically sound and feasible. The use of clinical datasets (TCGA) and patient tissue sections for translational analysis adds significant value. However, the timeline may be slightly optimistic given the complexity of multi-omics integration and functional validation. Overall, the workflow is actionable and provides a clear path to generating biologically meaningful insights."
+                }
+            }
+        }
+    },
+    {
+        "id": 4,
+        "query": "How would you quantify the impact of the physical proximity between TAMs and endothelial cells on the activation of pro-angiogenic signaling pathways?",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, with a clear progression from spatial mapping to functional validation. Each step builds on the previous one, ensuring a coherent narrative that links TAM-endothelial proximity to pro-angiogenic signaling. The inclusion of spatial transcriptomics, ligand-receptor interaction profiling, and comparative transcriptomic analysis demonstrates a strong understanding of the biological processes involved. However, the workflow could benefit from a more explicit discussion of how the findings will be integrated into broader tumor phenotype studies, such as survival or metastasis outcomes.",
+                    "tools_comment": "The recommended tools are robust and appropriate for the task, with a mix of cutting-edge and mainstream options. The inclusion of TiRank for spatial phenotype association is commendable, as it is specifically designed for TME studies. However, the workflow could have been elevated by incorporating additional state-of-the-art tools like SpaPheno or scPER, which are more specialized for linking spatial and cellular states to phenotypic outcomes. The use of CellPhoneDB and CARD is solid but leans slightly towards mainstream rather than highly specialized tools for TME-specific analyses.",
+                    "feasibility_comment": "The proposed validation methods, including co-culture systems, Transwell assays, and tissue-level imaging, are scientifically sound and feasible. The use of Laser Capture Microdissection (LCM) for spatially resolved transcriptomics is a strong choice for validating proximity-specific gene expression. The workflow demonstrates a clear path to actionable biological insights, with a strong emphasis on experimental validation. However, the feasibility could be slightly improved by discussing potential challenges, such as the technical limitations of LCM or the scalability of co-culture systems for high-throughput studies."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, progressing from hypothesis formulation to experimental validation. It integrates in vitro and in vivo approaches, ensuring a comprehensive investigation of TAM-EC interactions. The inclusion of proximity modulation, functional assays, and molecular analyses aligns well with the biological narrative of studying pro-angiogenic signaling. However, the workflow could benefit from a more explicit discussion of how the findings will directly translate to clinical or therapeutic contexts.",
+                    "tools_comment": "The response recommends several robust tools and methods, such as CellChat and NicheNet, for modeling cell-cell communication, which are appropriate for studying TAM-EC interactions. However, it does not mention cutting-edge, TME-specific tools like SpaPheno or TiRank, which could enhance the spatial and phenotypic mapping of TAM-EC interactions. The use of spatial statistics (e.g., Ripley's K function) and imaging techniques is commendable but could be complemented by more advanced spatial transcriptomics tools like SpaPheno for higher scores.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear experimental steps and validation strategies. The use of both in vitro and in vivo models, along with advanced imaging and molecular techniques, ensures robust data generation. The validation plan using patient-derived samples and spatial transcriptomics is particularly strong, as it bridges experimental findings with clinical relevance. However, the response could have elaborated on the specific challenges and limitations of implementing these methods, such as the technical complexity of microfluidic devices or the cost of spatial transcriptomics."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, progressing from hypothesis formulation to experimental validation. It integrates direct and indirect co-culture systems, spatially controlled setups, and molecular assays to address the research question comprehensively. The inclusion of spatial transcriptomics and ligand-receptor interaction analysis strengthens the biological narrative, ensuring that the proximity-dependent effects are mechanistically explored. However, the workflow could benefit from a clearer integration of computational modeling with experimental data to predict spatial effects more robustly.",
+                    "tools_comment": "The workflow recommends robust and widely used tools like CellPhoneDB and NicheNet for ligand-receptor interaction analysis, which are appropriate for studying cell-cell communication. However, it does not include cutting-edge TME-specific tools such as SpaPheno or scPER, which could provide deeper insights into spatially resolved phenotypes and their association with angiogenesis. Incorporating such tools would elevate the workflow's ability to map spatial architectures to functional outcomes more precisely.",
+                    "feasibility_comment": "The proposed validation methods, including blocking cell-cell contact, gene knockdown/overexpression, and in vivo xenograft models, are scientifically sound and feasible. The use of both in vitro and in vivo systems ensures translational relevance. The inclusion of advanced imaging techniques and functional assays further supports the robustness of the validation strategy. However, the workflow could explicitly address potential challenges, such as variability in TAM differentiation or the scalability of spatially controlled co-culture systems, to enhance its practical applicability."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, progressing from spatial characterization to functional validation and mechanistic dissection. The tiered approach ensures a clear transition from observation to causation and mechanism, which is critical for establishing the role of TAM-EC proximity in angiogenesis. The inclusion of both in vivo and in vitro models strengthens the biological narrative, and the use of specific markers and metrics (e.g., Proximity Index, phospho-epitopes) aligns well with the hypothesis. However, the workflow could benefit from a more explicit discussion of how these findings might translate to patient-specific therapeutic strategies.",
+                    "tools_comment": "The response demonstrates a solid understanding of spatial and molecular tools, recommending advanced platforms like mIF, IMC, and digital pathology software (HALO, QuPath). However, it lacks explicit mention of cutting-edge TME-specific tools like SpaPheno or TiRank, which could enhance the spatial-phenotype linkage. While mainstream tools like CellPhoneDB and NicheNet are appropriate for ligand-receptor analysis, the absence of more specialized tools for spatially resolved phenotype mapping slightly limits the score. The rationale for tool selection is sound but could be improved by integrating state-of-the-art algorithms tailored to TME studies.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear experimental steps and validation strategies. The use of orthotopic models, transgenic mice, and co-culture systems ensures robust biological relevance. The inclusion of advanced imaging techniques (e.g., intravital imaging, FRET biosensors) and functional assays (e.g., vessel permeability, angiogenesis metrics) provides strong translational potential. The validation plan is comprehensive, covering both molecular and functional endpoints. However, the reliance on specific transgenic models and advanced imaging platforms may pose logistical challenges for some labs, which could be mitigated by suggesting alternative approaches."
+                }
+            }
+        }
+    },
+    {
+        "id": 5,
+        "query": "Propose a logic for analyzing how cancer-associated fibroblasts (CAFs) construct a pro-tumorigenic macrophage niche by modulating monocyte recruitment patterns.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, with a clear progression from spatial mapping to single-cell analysis, computational modeling, and functional validation. Each step builds upon the previous one, creating a coherent narrative that aligns with the biological question of how CAFs modulate monocyte recruitment and macrophage niche formation. The integration of spatial, transcriptional, and functional data is scientifically sound and well-justified. However, the workflow could benefit from explicitly addressing potential confounders, such as heterogeneity within CAF subtypes or macrophage polarization states, which might influence the interpretation of results.",
+                    "tools_comment": "The tool recommendations are robust and appropriate for the task, with a mix of mainstream tools (e.g., CellPhoneDB, scRNA-seq) and specialized computational pipelines (e.g., ConsensusTME, quanTIseq). However, the workflow does not include cutting-edge, TME-specific tools like SpaPheno or scPER, which could enhance the spatial and phenotype mapping aspects. For example, SpaPheno could be used to identify spatially resolved biomarkers predictive of macrophage polarization states, while scPER could align CAF subtypes with specific immune phenotypes. Including such tools would elevate the workflow's sophistication and relevance to TME-specific research.",
+                    "feasibility_comment": "The proposed experimental validation using 3D co-culture models is highly feasible and aligns well with the biological question. This approach effectively mimics the tumor microenvironment and allows for functional testing of ligand-receptor interactions identified computationally. The inclusion of blocking experiments to test specific interactions adds translational value. However, the workflow could further strengthen its feasibility by suggesting complementary in vivo validation methods, such as patient-derived xenografts (PDX) or organoid models, to confirm findings in a more physiologically relevant context."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from hypothesis formation to experimental validation. It integrates multiple layers of analysis (functional assays, transcriptomics, proteomics, and spatial analysis) to address the central question of how CAFs modulate monocyte recruitment and macrophage polarization. The inclusion of both in vitro and in vivo models ensures a comprehensive approach to understanding the biological mechanisms. However, the workflow could benefit from a more explicit connection between the spatial analysis and the therapeutic targeting steps to strengthen the narrative.",
+                    "tools_comment": "The workflow recommends robust mainstream tools and techniques, such as RNA-seq, proteomics, and pathway analysis tools like GSEA and Ingenuity Pathway Analysis. However, it lacks the inclusion of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could provide deeper insights into spatial and phenotypic associations. For example, SpaPheno could enhance the spatial transcriptomics analysis, and scPER could better align single-cell data with phenotypic outcomes. While the suggested tools are appropriate, the absence of these advanced methods limits the workflow's ability to fully exploit state-of-the-art computational approaches.",
+                    "feasibility_comment": "The proposed validation methods, including neutralization experiments, invasion assays, and in vivo models, are scientifically sound and feasible. The use of multiplex imaging and spatial transcriptomics adds translational value by enabling the study of CAF-macrophage interactions in the context of the TME. The therapeutic targeting section is well-conceived, with a clear plan for testing inhibitors and correlating findings with clinical outcomes. Overall, the validation strategy is robust and actionable, though the inclusion of organoid models could further enhance the translational relevance."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental design to computational analysis and clinical translation. The inclusion of co-culture systems, secretome analysis, and spatial transcriptomics ensures a comprehensive investigation of CAF-mediated monocyte recruitment and macrophage polarization. The mechanistic validation steps, including functional blocking and CRISPR knockdown, are scientifically sound and align with the biological narrative. However, the workflow could benefit from explicitly linking the computational predictions to specific experimental validations earlier in the pipeline.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like CellPhoneDB, NicheNet, and STRING for cell-cell communication and network analysis, which are appropriate for the task. However, it lacks the inclusion of more specialized TME-specific tools such as SpaPheno or TiRank, which could enhance the identification of spatially resolved biomarkers or prioritize CAF-macrophage interactions predictive of clinical outcomes. While the tools suggested are effective, the absence of cutting-edge phenotype-aware tools slightly limits the depth of phenotype mapping.",
+                    "feasibility_comment": "The proposed experimental and computational approaches are highly feasible and translationally relevant. The use of patient-derived samples, organoid models, and in vivo systems ensures that findings can be validated in biologically relevant contexts. The clinical translation step, involving correlation of CAF and macrophage markers with patient outcomes, is particularly strong and actionable. However, the workflow could further emphasize the integration of computational predictions with wet-lab validation to streamline hypothesis testing."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and scientifically coherent, transitioning seamlessly from identifying CAF-derived signals to validating their functional roles in monocyte recruitment and macrophage polarization. The hypothesis is well-structured, and the experimental steps are clearly aligned with the biological narrative. The inclusion of spatial and functional assays ensures a comprehensive understanding of the CAF-monocyte/macrophage niche. However, the workflow could benefit from a more explicit discussion of potential confounding factors, such as heterogeneity within CAF subsets or the influence of other TME components.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools and their relevance to the task. Tools like NicheNet, CellChat, and spatial transcriptomics are appropriately recommended for ligand-receptor interaction mapping and spatial analysis. However, the response could have been elevated by explicitly mentioning more specialized tools like SpaPheno or TiRank, which are designed for spatially resolved phenotype mapping. The use of mainstream tools like scRNA-seq and multiplex imaging is well-justified, but the absence of cutting-edge TME-specific tools slightly limits the score.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear experimental designs for both in vitro and in vivo validation. The use of functional assays, genetic/pharmacologic targeting, and advanced imaging techniques ensures robust validation of the hypotheses. The integration of computational modeling with experimental data is a strength, and the translational potential is well-articulated. However, the feasibility score is slightly reduced due to the high resource demands of the proposed methods (e.g., intravital microscopy, multiplex imaging), which may limit accessibility for some research groups."
+                }
+            }
+        }
+    },
+    {
+        "id": 6,
+        "query": "I want to identify the specific ligand-receptor pairs that mediate macrophage-induced immunosuppressive angiogenesis in Triple-Negative Breast Cancer (TNBC).",
+        "evaluations": {
+            "model1": {
+                "logic": 7.5,
+                "tools": 6.8,
+                "feasibility": 7.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, beginning with scRNA-seq to profile the tumor microenvironment and progressing to ligand-receptor interaction analysis using CellPhoneDB. However, it lacks a deeper exploration of macrophage-specific signaling pathways and angiogenesis-related phenotypes. The biological narrative is coherent but somewhat generic, as it does not explicitly address how the identified ligand-receptor pairs will be linked to immunosuppressive angiogenesis or validated in a TNBC-specific context.",
+                    "tools_comment": "The recommendation of CellPhoneDB is appropriate for analyzing ligand-receptor interactions, but it is not a state-of-the-art tool for phenotype-specific analysis in the TME. Tools like CellChat or Squidpy could have been mentioned for spatial context, and more advanced tools like SpaPheno or Scissor could have been used to directly link ligand-receptor interactions to angiogenesis phenotypes. The response lacks cutting-edge tools tailored for TME-specific phenotype mapping.",
+                    "feasibility_comment": "The proposed workflow is feasible but lacks a clear plan for experimental validation. While the identification of ligand-receptor pairs is a good starting point, the response does not specify how these findings will be validated in vitro or in vivo, such as through functional assays (e.g., CRISPR screens targeting specific ligands/receptors) or spatial validation using multiplex immunofluorescence (mIF). This omission weakens the translational potential of the workflow."
+                }
+            },
+            "model2": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from cell isolation to multi-omics analysis and functional validation. It effectively integrates transcriptomics, proteomics, and spatial transcriptomics to identify ligand-receptor pairs. However, the narrative could be improved by explicitly linking each step to the overarching goal of identifying immunosuppressive angiogenesis mechanisms. For example, the integration of immunosuppressive cytokine profiling with angiogenesis assays could be more clearly articulated.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, CellPhoneDB, and NicheNet, which are appropriate for ligand-receptor interaction analysis. However, it lacks the inclusion of more specialized tools like SpaPheno or scPER, which could provide deeper insights into spatially resolved or phenotype-specific interactions. The use of these state-of-the-art tools would enhance the precision of identifying TME-specific ligand-receptor pairs linked to angiogenesis and immunosuppression.",
+                    "feasibility_comment": "The proposed validation methods, including co-culture assays, spatial transcriptomics, and CRISPR knockdown, are scientifically sound and feasible. The use of TNBC mouse models and neutralizing antibodies adds translational value. However, the workflow could benefit from a more detailed plan for integrating multi-omics data into a cohesive hypothesis, as well as a clearer strategy for prioritizing ligand-receptor pairs for therapeutic testing."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from hypothesis generation to experimental validation and clinical correlation. It effectively integrates computational and experimental approaches, ensuring a comprehensive investigation of ligand-receptor pairs in TNBC. However, the workflow could benefit from a more explicit focus on spatial transcriptomics or advanced spatial analysis tools to better capture the TME's spatial architecture, which is critical for understanding macrophage-endothelial interactions.",
+                    "tools_comment": "While the workflow recommends robust tools like Seurat, Scanpy, CellChat, and NicheNet, it lacks the inclusion of more specialized, cutting-edge tools tailored for TME-phenotype mapping, such as SpaPheno or scPER. These tools could provide deeper insights into spatially resolved ligand-receptor interactions and their phenotypic implications. The reliance on mainstream tools limits the depth of phenotype-specific analysis.",
+                    "feasibility_comment": "The proposed validation methods, including co-culture systems, gene editing, and in vivo models, are scientifically sound and feasible. The integration of bioinformatics and experimental data is well-conceived, and the emphasis on clinical correlation enhances translational relevance. However, the workflow could be strengthened by suggesting multiplex immunofluorescence (mIF) or spatial proteomics for validating spatial interactions in situ, which are critical for understanding the TME's complexity."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and scientifically coherent, transitioning seamlessly from discovery to validation. The hypothesis is well-articulated, focusing on macrophage-induced immunosuppressive angiogenesis in TNBC. The stepwise approach integrates spatial transcriptomics, single-cell RNA sequencing, and functional validation, ensuring a robust pipeline to identify and validate ligand-receptor pairs. The inclusion of both in vitro and in vivo validation, as well as clinical correlation, strengthens the biological narrative and translational potential.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools for TME analysis. Tools like CellChat, NicheNet, and CellPhoneDB are appropriately recommended for ligand-receptor inference, which is critical for this task. However, the response could have been further elevated by mentioning more specialized tools like SpaPheno or BeyondCell, which are designed for spatially resolved phenotype mapping. The rationale for tool selection is clear and biologically sound, focusing on the interplay between TAMs, endothelial cells, and T cells.",
+                    "feasibility_comment": "The proposed validation strategy is highly feasible and well-aligned with current experimental capabilities. The use of co-culture systems, CRISPR-based interventions, and syngeneic mouse models ensures that the findings can be rigorously tested. The inclusion of clinical validation through retrospective cohort analysis adds significant translational value. Potential challenges, such as redundancy in L-R pairs and spatial zonation effects, are acknowledged with appropriate mitigation strategies, further enhancing the feasibility of the workflow."
+                }
+            }
+        }
+    },
+    {
+        "id": 7,
+        "query": "How can computational modeling be used to analyze the dynamic regulation of pro-angiogenic factors (beyond VEGF) by macrophages under chronic hypoxia?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from computational modeling to experimental validation. The use of gene regulatory network (GRN) inference and RNA velocity is appropriate for understanding the regulation of pro-angiogenic factors under chronic hypoxia. However, the workflow could benefit from a more explicit connection between the computational findings and their biological implications, such as how these factors influence angiogenesis or tumor progression in the TME.",
+                    "tools_comment": "The recommended tools, SCENIC and scvelo, are robust and widely used for GRN inference and RNA velocity analysis, respectively. However, the workflow lacks the inclusion of more specialized tools tailored to TME-specific dynamics, such as SpaPheno or Scissor, which could provide deeper insights into the spatial and phenotypic context of macrophage behavior. This omission limits the ability to directly link computational findings to tumor phenotypes.",
+                    "feasibility_comment": "The proposed validation using mouse models is scientifically sound and aligns well with the computational predictions. However, the workflow could be strengthened by suggesting specific experimental techniques, such as multiplex immunofluorescence (mIF) to spatially validate macrophage localization and pro-angiogenic factor expression, or CRISPR screens to test the functional relevance of identified regulatory networks. These additions would enhance the translational value of the findings."
+                }
+            },
+            "model2": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from defining the biological system to experimental data collection, computational modeling, and validation. It appropriately integrates macrophage polarization, hypoxia signaling, and pro-angiogenic factor dynamics. However, the workflow could benefit from a more explicit connection between the computational model outputs and their direct implications for therapeutic strategies or clinical phenotypes. Additionally, the inclusion of spatial modeling (e.g., spatial heterogeneity in hypoxia or macrophage distribution) would enhance the biological narrative.",
+                    "tools_comment": "The tools recommended (e.g., MATLAB, R, Python, COPASI, CellDesigner) are robust and widely used for computational modeling. However, they are general-purpose platforms and lack specificity for tumor microenvironment (TME) or hypoxia-related modeling. The response does not mention cutting-edge, phenotype-aware tools like SpaPheno, scPER, or BeyondCell, which could provide deeper insights into macrophage-driven angiogenesis in a spatially resolved or phenotype-specific manner. Incorporating such tools would elevate the workflow's sophistication and relevance to TME research.",
+                    "feasibility_comment": "The proposed workflow is feasible and grounded in established experimental and computational methodologies. The use of co-culture systems, RNA-seq, and multiplex assays for data collection is appropriate and actionable. The validation plan, including time-course studies and angiogenesis assays, is scientifically sound. However, the response could strengthen its translational value by suggesting specific in vivo models (e.g., tumor xenografts or ischemic wound models) or advanced validation techniques like multiplex immunofluorescence (mIF) to confirm spatial and temporal dynamics of macrophage-driven angiogenesis."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.5,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from data collection to hypothesis generation, model development, validation, and application. However, it lacks specificity in connecting the computational modeling directly to tumor phenotypes or survival outcomes. While the focus on macrophage regulation of pro-angiogenic factors under hypoxia is clear, the narrative could be strengthened by explicitly linking these dynamics to tumor microenvironment phenotypes, such as angiogenesis-driven metastasis or therapy resistance.",
+                    "tools_comment": "The response suggests general-purpose modeling tools like MATLAB, Python, and COPASI, which are robust but not specialized for tumor microenvironment analysis. It misses the opportunity to recommend state-of-the-art tools like SpaPheno or scPER, which could provide deeper insights into spatial or cellular phenotypes in the TME. For example, SpaPheno could be used to spatially map macrophage-secreted factors and their impact on angiogenesis, while scPER could align macrophage subtypes with hypoxia-driven phenotypic changes.",
+                    "feasibility_comment": "The proposed workflow is feasible and includes a clear validation step using experimental data, such as RNA-seq and proteomics. However, it could benefit from more specific suggestions for wet-lab validation, such as multiplex immunofluorescence (mIF) to spatially validate macrophage-secreted factors in hypoxic regions of tumors or CRISPR screens to identify key regulatory genes. These would enhance the translational value of the computational predictions."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, transitioning seamlessly from data curation to hypothesis-driven modeling and validation. The multi-scale approach (GRN, secretion dynamics, and population-level modeling) is well-justified and aligns with the biological complexity of macrophage-mediated angiogenesis under hypoxia. The inclusion of feedback loops, temporal dynamics, and spatial heterogeneity reflects a deep understanding of the tumor microenvironment. However, the workflow could benefit from explicitly addressing how these models might integrate patient-derived data or clinical relevance, which would further strengthen its translational impact.",
+                    "tools_comment": "The response recommends a robust set of tools for network biology (Cytoscape, STRING), dynamic modeling (MATLAB SimBiology, COPASI, PhysiCell), and data analysis (R, Python). While these are highly appropriate for the proposed tasks, the absence of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank slightly limits its score. These tools could enhance the workflow by providing more direct links between macrophage phenotypes, spatial architectures, and angiogenic outcomes. For example, SpaPheno could be used to spatially resolve macrophage-secreted factors in a tumor context, and TiRank could prioritize key regulatory nodes in the angiogenic network.",
+                    "feasibility_comment": "The proposed experimental validation plan is highly feasible and scientifically sound. The use of time-course omics data, secretomics, and phospho-proteomics is well-suited to capture the dynamic regulation of angiogenic factors. The iterative validation loop, involving siRNA/pharmacological inhibition and endothelial tube formation assays, ensures that the computational predictions are actionable and testable. The plan also acknowledges key challenges like parameter estimation and hypoxia gradients, demonstrating a realistic understanding of experimental limitations. However, the feasibility could be further enhanced by discussing the scalability of the approach to patient-derived macrophages or organoid models, which would improve its clinical relevance."
+                }
+            }
+        }
+    },
+    {
+        "id": 8,
+        "query": "Design a strategy to analyze the functional heterogeneity of macrophages located in different spatial compartments (e.g., tumor nest vs. stroma).",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates a clear and logical progression from spatial mapping to functional validation. It begins with spatial transcriptomics to map macrophage distribution, followed by immunohistochemistry for interaction analysis, computational tools for phenotype association, and finally, 3D co-culture models for validation. Each step builds on the previous one, ensuring a coherent narrative that aligns with the goal of understanding macrophage heterogeneity in spatial compartments. However, the workflow could benefit from explicitly addressing how spatial transcriptomics data will be integrated with phenotypic data in Step 3 to ensure seamless transition between spatial and functional analyses.",
+                    "tools_comment": "The model recommends advanced tools like Scissor for phenotype-specific subpopulation identification and CellPhoneDB for cell-cell communication analysis, which are highly relevant for the task. While these tools are appropriate, the inclusion of additional state-of-the-art tools such as SpaPheno or Squidpy for spatially resolved phenotype mapping could further enhance the analysis. The use of CARD for spatial deconvolution is a strong choice, but the rationale for selecting this over other spatial deconvolution tools (e.g., SpaOTsc) could be elaborated. Overall, the tool selection is robust and well-justified, but there is room for slight improvement in incorporating cutting-edge TME-specific tools.",
+                    "feasibility_comment": "The proposed validation strategy using 3D tumor-immune-stromal co-culture models is scientifically sound and aligns well with the computational findings. This approach provides a realistic platform to study macrophage interactions and validate predictions. However, the feasibility could be further strengthened by discussing potential challenges, such as the scalability of 3D models or the reproducibility of spatial transcriptomics findings in vitro. Additionally, suggesting complementary validation methods, such as multiplex immunofluorescence (mIF) or CRISPR screens, could provide more robust validation of the findings."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from sample collection to high-level phenotype association. The inclusion of spatial segmentation, multi-omics profiling, and functional assays ensures a comprehensive approach to studying macrophage heterogeneity. The integration of spatial and single-cell data is particularly strong, providing a clear biological narrative that aligns with the research objective. However, the workflow could benefit from explicitly linking the findings to specific tumor phenotypes (e.g., survival, metastasis) earlier in the design.",
+                    "tools_comment": "The model recommends robust mainstream tools like Seurat, Scanpy, and CellPhoneDB, which are appropriate for single-cell and spatial data analysis. However, it lacks mention of cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which are designed to directly link spatial or cellular states to tumor phenotypes. Incorporating these tools would enhance the workflow's ability to map macrophage heterogeneity to functional outcomes like immune evasion or therapeutic resistance.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and translationally relevant. The use of spatial transcriptomics, imaging mass cytometry, and functional assays provides a strong foundation for generating actionable biological hypotheses. The validation plan, including RNAscope and flow cytometry, is sound and ensures reproducibility. Cross-species analysis adds an additional layer of robustness, making the findings more generalizable. However, the workflow could benefit from a more detailed discussion of potential challenges, such as tissue dissociation biases or spatial resolution limitations."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from tissue collection to high-level biological interpretation. The inclusion of spatial transcriptomics, single-cell RNA sequencing, and imaging ensures a comprehensive approach to studying macrophage heterogeneity. The integration of spatial and single-cell data is particularly commendable, as it aligns well with the goal of understanding functional heterogeneity in spatial compartments. However, the workflow could benefit from explicitly addressing potential challenges, such as batch effects or technical artifacts, which are common in multi-modal data integration.",
+                    "tools_comment": "The model recommends robust mainstream tools like 10x Genomics Visium, NanoString GeoMx DSP, and droplet-based single-cell RNA-seq platforms, which are appropriate for the task. However, it does not mention cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could enhance the analysis by providing deeper insights into spatially resolved phenotypes or linking macrophage states to tumor phenotypes. For example, SpaPheno could be used to identify spatial biomarkers predictive of macrophage function, and TiRank could help rank macrophage subtypes based on their influence on tumor progression. The absence of these tools slightly limits the workflow's sophistication.",
+                    "feasibility_comment": "The proposed validation methods, including in vitro functional assays and in vivo animal models, are scientifically sound and feasible. The use of multiplex imaging and computational modeling further strengthens the translational potential of the findings. However, the workflow could be improved by specifying the experimental controls and addressing potential limitations, such as the difficulty of isolating macrophages from specific spatial compartments without contamination from neighboring cells."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, transitioning seamlessly from spatial mapping to functional validation. It integrates multiple complementary technologies (e.g., mIF, spatial transcriptomics, scRNA-seq) to systematically dissect macrophage heterogeneity in the tumor microenvironment. The inclusion of both discovery (e.g., unbiased transcriptomics) and hypothesis-testing (e.g., perturbation studies) approaches ensures a robust scientific narrative. The focus on spatial compartments (tumor nest vs. stroma) is biologically coherent and aligns with the overarching goal of linking macrophage localization to function.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools and technologies. It recommends advanced spatial and single-cell tools like Visium, MERFISH, and CITE-seq, as well as computational tools like Tangram and Cell2location for spatial origin inference. While mainstream tools like Seurat and CellChat are included, the workflow could have been further strengthened by explicitly mentioning TME-specific tools like SpaPheno or TiRank for phenotype mapping. However, the rationale for tool selection is clear and biologically relevant, particularly in the context of macrophage functional heterogeneity.",
+                    "feasibility_comment": "The proposed validation strategies are scientifically sound and feasible. The use of ex vivo functional assays (e.g., phagocytosis, secretome analysis) and in vivo perturbation models (e.g., CSF1R inhibitors, genetic knockouts) is appropriate for testing compartment-specific macrophage functions. The inclusion of human validation using tumor tissue microarrays (TMAs) adds translational relevance. However, the reliance on advanced spatial transcriptomics and single-cell technologies may pose logistical and cost challenges, which should be acknowledged in the feasibility assessment."
+                }
+            }
+        }
+    },
+    {
+        "id": 9,
+        "query": "I want to study how macrophage-mediated collagen remodeling facilitates the migration of vascular endothelial cells. Provide a computational analysis path.",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically coherent and transitions well from spatial transcriptomics to single-cell RNA-seq analysis, followed by integrative analysis and optional wet-lab validation. The biological narrative is clear, focusing on macrophage-mediated collagen remodeling and endothelial migration. However, the workflow could benefit from a more explicit explanation of how the computational findings will directly inform the wet-lab experiments, particularly in terms of prioritizing specific ligand-receptor pairs or signaling pathways for validation.",
+                    "tools_comment": "The tool recommendations are solid but not cutting-edge for TME-specific phenotype mapping. While tools like Seurat, scanpy, and CellPhoneDB are robust and widely used, they lack the specificity of newer tools like SpaPheno, scPER, or TiRank, which are designed to link spatial and cellular states to phenotypes. The inclusion of Cottrazm is a positive, but its role in the workflow could be better justified. The absence of tools like SpaPheno for spatial biomarker identification or Scissor for phenotype alignment is a missed opportunity.",
+                    "feasibility_comment": "The proposed wet-lab validation methods, such as IHC, immunofluorescence, and 3D co-culture models, are appropriate and feasible for validating the computational findings. However, the workflow could be strengthened by suggesting more advanced validation techniques, such as spatially resolved proteomics or CRISPR screens, to directly test the functional relevance of identified pathways or ligand-receptor pairs. Overall, the validation plan is sound but could be more innovative."
+                }
+            },
+            "model2": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from data acquisition to high-level phenotype association. It effectively integrates transcriptomics, proteomics, and scRNA-seq data to study macrophage-mediated ECM remodeling and endothelial migration. However, the narrative could be more explicitly tied to the tumor microenvironment (TME), as the focus on macrophage-endothelial interactions is somewhat generic and not explicitly contextualized within cancer biology.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, Scanpy, DESeq2, and CellPhoneDB, which are suitable for the proposed analyses. However, it lacks cutting-edge, TME-specific tools such as SpaPheno, scPER, or BeyondCell, which could provide deeper insights into spatial and phenotypic associations within the TME. For example, SpaPheno could be used to spatially resolve macrophage-endothelial interactions in the context of collagen remodeling, and scPER could align cell states with endothelial migration phenotypes.",
+                    "feasibility_comment": "The proposed validation methods, including in vitro co-culture systems and collagen gel invasion assays, are scientifically sound and feasible. The inclusion of 3D ECM modeling and agent-based simulations adds translational value. However, the workflow could benefit from suggesting advanced experimental techniques like multiplex immunofluorescence (mIF) or CRISPR screens to validate specific macrophage-endothelial signaling pathways in the TME."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and follows a coherent progression from hypothesis definition to validation. It effectively integrates transcriptomics, proteomics, and imaging data to address the biological question. However, the transition from collagen matrix analysis to endothelial cell migration simulations could benefit from a more explicit connection, such as specifying how the mechanical properties of the matrix directly influence migration dynamics.",
+                    "tools_comment": "The suggested tools are robust and widely used (e.g., DESeq2, MaxQuant, Cytoscape, COMSOL Multiphysics). However, the workflow lacks TME-specific or cutting-edge tools like SpaPheno or scPER that could provide deeper insights into spatial or cellular interactions. For example, SpaPheno could be used to spatially resolve macrophage-collagen interactions, and scPER could align macrophage subtypes with endothelial migration phenotypes. The absence of these tools limits the depth of phenotype mapping.",
+                    "feasibility_comment": "The proposed validation methods, such as siRNA knockdown and live-cell imaging, are scientifically sound and feasible. However, the workflow could benefit from additional validation strategies, such as using organoid models or CRISPR screens, to better mimic the TME and validate the role of specific genes or proteins in collagen remodeling and endothelial migration."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, moving seamlessly from data acquisition to hypothesis generation and validation. It effectively integrates macrophage phenotypes, ECM remodeling, and endothelial migration into a coherent biological narrative. The inclusion of spatial transcriptomics and predictive modeling adds depth to the analysis, ensuring a comprehensive understanding of the macrophage-ECM-endothelial axis. However, the workflow could benefit from a more explicit discussion of how to handle potential confounding factors, such as tissue heterogeneity or batch effects in multi-omics data integration.",
+                    "tools_comment": "The tool recommendations are robust and appropriate for the task, including mainstream tools like DESeq2, CellChat, and NicheNet, which are well-suited for analyzing cell-cell communication and differential expression. However, the workflow does not explicitly mention cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could enhance the phenotype mapping and spatial analysis components. While the tools suggested are professional and reliable, incorporating these specialized algorithms would elevate the workflow to an expert level.",
+                    "feasibility_comment": "The proposed validation strategies, including CRISPR/siRNA knockdowns, pharmacological inhibition, and spatial transcriptomics, are scientifically sound and actionable. The emphasis on generating testable hypotheses and creating public resources like a Shiny App demonstrates a strong translational focus. The workflow's reliance on publicly available datasets and its adaptability to new data make it highly feasible. However, the success of the validation phase will depend on the availability of high-quality macrophage-conditioned media datasets and the reproducibility of the computational predictions in experimental settings."
+                }
+            }
+        }
+    },
+    {
+        "id": 10,
+        "query": "How would you analyze the potential mechanisms by which macrophages contribute to resistance against anti-angiogenic therapies like bevacizumab?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from identifying macrophage subtypes to validating their roles in therapy resistance. However, it lacks a deeper integration of advanced spatial and phenotype-aware tools that could provide more nuanced insights into macrophage contributions. For example, while ligand-receptor interactions are addressed, the use of tools like SpaPheno or TiRank could have enhanced the spatial and phenotypic mapping of macrophages in the tumor microenvironment.",
+                    "tools_comment": "The recommended tools (e.g., CIBERSORT, MCP-counter, CellPhoneDB) are robust and widely used but are not cutting-edge for TME-specific phenotype mapping. The workflow misses the opportunity to leverage state-of-the-art tools like SpaPheno for spatial biomarker identification or Scissor for linking macrophage states to therapy resistance phenotypes. These omissions limit the depth of the analysis.",
+                    "feasibility_comment": "The proposed experimental validation steps, including 3D co-culture models and in vivo studies, are scientifically sound and feasible. The inclusion of imaging techniques like IHC and immunofluorescence adds translational value by providing spatial context. However, the workflow could benefit from suggesting multiplex imaging techniques (e.g., mIF or CODEX) for higher-resolution spatial analysis of macrophage interactions."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates a clear and logical progression from hypothesis formulation to experimental validation and clinical translation. It effectively integrates in vitro, in vivo, and omics-based approaches to dissect the role of macrophages in resistance to bevacizumab. The inclusion of genetic manipulation, multi-omics integration, and spatial transcriptomics ensures a comprehensive exploration of the biological mechanisms. However, the workflow could benefit from a more explicit connection between the computational analyses and the proposed therapeutic strategies, such as how specific pathways identified in silico would directly inform combination therapy design.",
+                    "tools_comment": "The workflow recommends robust and widely used tools like Seurat, Monocle, and CIBERSORT for single-cell and immune deconvolution analyses, which are appropriate for the task. However, it lacks mention of more specialized tools tailored for tumor microenvironment (TME) and phenotype mapping, such as SpaPheno or TiRank, which could enhance the identification of spatially resolved macrophage-driven resistance mechanisms. Incorporating these tools would elevate the computational rigor and phenotype-specific insights of the analysis.",
+                    "feasibility_comment": "The proposed experimental and computational approaches are highly feasible and well-aligned with current methodologies in tumor microenvironment research. The use of co-culture systems, animal models, and clinical sample validation ensures translational relevance. The inclusion of macrophage depletion strategies and pharmacological inhibitors provides actionable paths for therapeutic intervention. However, the workflow could further emphasize the feasibility of scaling these findings into clinical trials, such as by proposing specific biomarkers for patient stratification or combination therapy testing."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from hypothesis generation to experimental validation. It provides a clear scientific narrative, starting with a literature review to identify knowledge gaps, followed by experimental design, data collection, and bioinformatics analysis. However, it lacks specificity in connecting macrophage subtypes or spatial architectures directly to resistance mechanisms, which could strengthen the biological narrative.",
+                    "tools_comment": "The workflow suggests mainstream tools like STRING, Cytoscape, and GSEA, which are robust but not specialized for TME-specific phenotype mapping. It misses cutting-edge tools like SpaPheno or scPER that could provide deeper insights into spatially resolved macrophage phenotypes or their interaction with tumor cells. Incorporating such tools would enhance the ability to link macrophage states to resistance mechanisms.",
+                    "feasibility_comment": "The proposed validation methods, including functional assays and in vivo models, are scientifically sound and feasible. However, the workflow could benefit from suggesting advanced validation techniques like multiplex immunofluorescence (mIF) to spatially resolve macrophage-tumor interactions or organoid models to mimic the TME more accurately. These additions would improve translational relevance."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and scientifically coherent, transitioning seamlessly from hypothesis generation to experimental validation. The narrative effectively integrates the role of TAMs in resistance to anti-angiogenic therapy, linking hypoxia, macrophage polarization, and compensatory signaling pathways. The inclusion of spatial and temporal dynamics, such as hypoxia mapping and vascular normalization, strengthens the biological narrative. However, the workflow could benefit from a more explicit discussion of how findings from each phase will iteratively inform subsequent phases, particularly in the context of biomarker discovery and therapeutic intervention.",
+                    "tools_comment": "The response demonstrates a solid understanding of tools for TME analysis, including advanced spatial profiling (mIF, IMC) and single-cell transcriptomics. However, while mainstream tools like CellChat and NicheNet are mentioned for cell-cell communication analysis, the workflow does not incorporate cutting-edge, phenotype-aware tools such as SpaPheno, scPER, or TiRank, which could enhance the precision of linking TAM phenotypes to resistance mechanisms. The inclusion of these tools would elevate the workflow's ability to map spatial and cellular states to tumor phenotypes more robustly.",
+                    "feasibility_comment": "The proposed experimental design is highly feasible and translationally relevant. The use of syngeneic and orthotopic models, coupled with patient biopsy analysis, ensures that findings are clinically applicable. The suggested validation methods, such as macrophage depletion/reprogramming and co-culture systems, are well-established and appropriate for testing the proposed mechanisms. The inclusion of clinical trial data and biomarker discovery further enhances the translational potential. However, the feasibility of targeting multiple pathways simultaneously (e.g., angiogenesis, immune suppression, ECM remodeling) may require additional discussion regarding prioritization and combinatorial strategies."
+                }
+            }
+        }
+    },
+    {
+        "id": 11,
+        "query": "How can I define and quantify the \"immune regulatory boundary\" between Tertiary Lymphoid Structures (TLS) and the surrounding tumor cells in colorectal cancer?",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from spatial transcriptomics to computational analysis, imaging validation, and functional assays. Each step builds on the previous one, creating a coherent narrative to address the research question. The inclusion of ligand-receptor analysis and co-culture models demonstrates a deep understanding of the biological processes at play in the tumor microenvironment. However, the workflow could benefit from explicitly addressing potential challenges, such as spatial resolution limitations or heterogeneity in TLS composition.",
+                    "tools_comment": "The tool recommendations are solid but not cutting-edge for TME-specific phenotype mapping. While tools like Visium, CARD, and CellPhoneDB are robust and widely used, they lack the specificity of state-of-the-art tools like SpaPheno, scPER, or TiRank, which are designed to link spatial or cellular states directly to tumor phenotypes. Including such tools could enhance the workflow's ability to uncover novel insights into immune regulation at the TLS-tumor boundary. The rationale for each tool is clear and biologically sound, but the absence of more advanced TME-specific tools slightly limits the score.",
+                    "feasibility_comment": "The proposed validation methods, including immunohistochemistry, imaging, and co-culture models, are highly feasible and appropriate for the research question. These methods provide robust ways to validate computational findings and explore functional interactions. The inclusion of organoid models is particularly commendable, as they closely mimic the native tumor microenvironment. The workflow demonstrates strong translational potential, with clear pathways to experimental validation and hypothesis testing."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is scientifically rigorous and logically transitions from tissue collection to high-level phenotype association. It integrates spatial, transcriptomic, and proteomic profiling to define the immune regulatory boundary, which is a complex and multi-dimensional task. The inclusion of TLS classification, spatial gradient analysis, and immune boundary index development demonstrates a clear biological narrative. However, the workflow could benefit from a more explicit explanation of how the immune boundary index will be validated computationally before experimental validation.",
+                    "tools_comment": "The response recommends robust mainstream tools like QuPath, Halo, and CellProfiler for spatial mapping, and advanced platforms such as 10x Genomics Visium and NanoString GeoMx for spatial transcriptomics. However, it does not mention cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to link spatial and cellular states to tumor phenotypes. Incorporating such tools could enhance the workflow's ability to identify phenotype-specific spatial architectures.",
+                    "feasibility_comment": "The proposed validation methods, including correlation with clinical outcomes, in vitro co-culture systems, and animal models, are scientifically sound and feasible. The use of syngeneic and PDX models for in vivo validation is particularly strong. However, the response could have elaborated on specific experimental designs for co-culture systems or organoids to replicate the TLS-tumor interface more precisely. Overall, the validation plan is actionable and aligns well with the biological objectives."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from tissue preparation to high-level data integration and interpretation. It effectively combines histological, molecular, and computational approaches to address the research question. The inclusion of spatial transcriptomics and proteomics ensures a comprehensive understanding of the immune regulatory boundary. However, the workflow could benefit from explicitly linking the computational analysis to specific tumor phenotypes, such as survival or drug response, to strengthen the biological narrative.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like ImageJ, QuPath, and spatial transcriptomics platforms, which are appropriate for the task. However, it does not mention cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which could enhance the analysis of spatially resolved immune-tumor interactions and their phenotypic implications. Incorporating these tools would elevate the workflow's ability to map immune regulatory boundaries to clinical outcomes.",
+                    "feasibility_comment": "The proposed validation methods, including in vitro co-culture systems and in vivo mouse models, are scientifically sound and feasible. These approaches provide a strong foundation for testing hypotheses generated from the computational and molecular analyses. The integration of multi-omics data and its correlation with clinical outcomes further enhances the translational potential of the study. However, the workflow could explicitly address potential challenges in scaling or reproducibility, particularly for spatial transcriptomics and proteomics."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is exceptionally well-structured and logically progresses from discovery to validation. It begins with defining the 'immune regulatory boundary' conceptually and then systematically applies high-resolution spatial and molecular profiling to quantify it. The transition from spatial mapping to transcriptomics and functional validation is coherent and biologically sound. The inclusion of clinical correlation and therapeutic hypothesis generation ensures translational relevance. The only minor critique is the potential complexity of integrating all these data types, which could have been addressed with a brief mention of computational frameworks for multi-modal data integration.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools and technologies tailored to the TME and TLS-specific analysis. The use of multiplexed immunofluorescence (mIF), Imaging Mass Cytometry (IMC), and spatial transcriptomics (e.g., Visium, CosMx) is highly appropriate for spatially resolving the TLS boundary. Advanced spatial analytics like Ripley's K-function, Moran's I, and clustering algorithms (PhenoGraph, Leiden) are well-suited for this task. However, the response could have explicitly mentioned cutting-edge phenotype-aware tools like SpaPheno or TiRank, which are designed for spatial phenotype mapping and could further enhance the workflow's precision.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear steps for wet-lab validation. The use of patient-derived organoids (PDOs) and murine models for functional testing is a robust approach to validate findings and test therapeutic hypotheses. The inclusion of autologous TLS-derived cells in co-culture systems is innovative and realistic. However, the reliance on high-resolution spatial transcriptomics and laser capture microdissection (LCM) may pose logistical and cost challenges, which could have been acknowledged. Overall, the experimental design is ambitious but achievable with current technologies."
+                }
+            }
+        }
+    },
+    {
+        "id": 12,
+        "query": "Design a workflow to quantify the \"spatial repulsion force\" of immune cells in an \"immune-excluded\" tumor phenotype and correlate it with patient prognosis.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, progressing coherently from spatial mapping to quantification of immune cell repulsion forces, and finally to clinical correlation and experimental validation. The scientific narrative is well-constructed, with each step building on the previous one to address the research question. The use of spatial transcriptomics to map immune exclusion and the subsequent modeling of spatial repulsion forces are particularly well-justified. However, the explanation of how spatial repulsion force is mathematically modeled could be more detailed to ensure reproducibility.",
+                    "tools_comment": "The tool recommendations are highly relevant and professional, with the inclusion of SpaPheno for predictive modeling and integration with clinical data being a standout choice. The use of Visium for spatial transcriptomics and CARD for cell type deconvolution is appropriate for the initial mapping step. However, the inclusion of CellPhoneDB for interaction analysis is less optimal for quantifying spatial repulsion forces, as it is more suited for ligand-receptor interaction studies. A more specialized tool like Squidpy or BeyondCell for spatial interaction modeling could have been suggested to further enhance the workflow.",
+                    "feasibility_comment": "The proposed validation strategy using 3D tumor-immune-stromal co-culture models is scientifically sound and aligns well with the computational findings. This approach is feasible and provides a robust method for testing the biological mechanisms underlying immune exclusion. However, additional details on how the experimental setup will mimic the spatial dynamics observed in silico would strengthen the feasibility assessment. For example, specifying how immune cell repulsion will be measured in the 3D models would add clarity."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from patient cohort selection to high-level phenotype association. It integrates spatial imaging, transcriptomics, and computational modeling to address the research question. The inclusion of validation steps and machine learning for predictive modeling further strengthens the scientific narrative. However, the workflow could benefit from a more explicit discussion of how the 'spatial repulsion force' metric will be standardized across diverse tumor types and patient cohorts.",
+                    "tools_comment": "The workflow recommends advanced imaging platforms (e.g., CODEX, MIBI) and spatial analysis tools (e.g., spatstat, scikit-spatial), which are appropriate for the task. However, it lacks mention of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to link spatial and cellular states to tumor phenotypes. Incorporating such tools could enhance the workflow's ability to uncover deeper phenotype associations.",
+                    "feasibility_comment": "The proposed validation steps, including independent cohort testing and experimental models (e.g., co-culture systems, CRISPR screens), are scientifically sound and feasible. The use of spatial transcriptomics and imaging data integration is highly actionable. However, the workflow could provide more detail on the scalability of these methods for larger cohorts and the potential challenges in standardizing spatial repulsion metrics across platforms."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 7.5,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from sample collection to clinical correlation. However, the biological narrative lacks specificity in defining how 'spatial repulsion force' is quantified and modeled. While the steps are coherent, the computational modeling of repulsion forces is vaguely described, and no clear link is made between the mechanical properties modeled and their biological relevance to immune exclusion.",
+                    "tools_comment": "The workflow suggests mainstream tools like ImageJ and CellProfiler for spatial mapping, which are robust but not specialized for TME-specific phenotype analysis. It misses advanced tools like SpaPheno or Squidpy, which are designed to analyze spatial interactions in the TME and could provide deeper insights into immune exclusion. Additionally, no mention is made of tools like scPER or TiRank, which could link spatial data to patient prognosis more effectively.",
+                    "feasibility_comment": "The proposed validation methods, such as functional assays and cross-validation with independent cohorts, are appropriate but lack specificity. For example, the workflow could have suggested multiplex imaging validation (e.g., mIF or imaging mass cytometry) to confirm spatial repulsion metrics or proposed organoid models to experimentally validate immune exclusion mechanisms. The feasibility of computational modeling for 'spatial repulsion force' is also questionable without further details on the parameters and data integration methods."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw data acquisition (FFPE tumor blocks, mIF imaging) to high-level phenotype association (prognostic correlation). The conceptual framework is well-defined, with clear definitions of 'spatial repulsion force' and its biological relevance. The stepwise progression from imaging to spatial metrics and survival analysis is scientifically coherent, and the inclusion of advanced spatial statistics (e.g., Ripley's K-function, spatial point process modeling) adds depth. However, the optional mechanistic correlates section could have been more tightly integrated into the main workflow rather than being treated as an add-on.",
+                    "tools_comment": "The workflow recommends a mix of robust mainstream tools (e.g., QuPath, Halo) and advanced spatial analysis methods (e.g., Ripley's K-function, spatial point process modeling). While these are appropriate, the absence of explicit mention of cutting-edge TME-specific tools like SpaPheno, scPER, or TiRank slightly detracts from the score. For example, SpaPheno could have been suggested for identifying spatial biomarkers predictive of survival, and TiRank could have been used to rank the importance of spatial features in prognosis. The rationale for the selected tools is sound, but the inclusion of more specialized tools would have elevated the recommendation.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and well-supported by current technologies. The use of mIF for spatial imaging and the detailed quality control measures (e.g., inter-observer variability, batch effect correction) ensure robustness. The validation plan, including internal cross-validation and external cohort validation, is scientifically sound. The optional integration with transcriptomics and spatial transcriptomics is ambitious but feasible, given the timeline and resources outlined. However, the reliance on retrospective FFPE samples may introduce variability in staining quality, which could impact downstream analyses. This limitation should be explicitly addressed in the workflow."
+                }
+            }
+        }
+    },
+    {
+        "id": 13,
+        "query": "How can we identify localized metabolic stress zones in spatial transcriptomics data caused by \"cell crowding\" or physical compression?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from spatial transcriptomics data processing to biological validation. The focus on metabolic stress caused by cell crowding is scientifically coherent, and the steps are well-aligned with the objective. However, the narrative could be strengthened by explicitly linking the stress signatures to specific tumor phenotypes or clinical outcomes, which is currently missing.",
+                    "tools_comment": "The tools recommended are robust and widely used (e.g., Seurat, CARD, and TiRank). However, the workflow lacks cutting-edge, TME-specific tools like SpaPheno or scPER, which are designed to directly link spatial or cellular states to tumor phenotypes. For example, SpaPheno could have been used to identify spatially resolved biomarkers of metabolic stress, and scPER could align stress signatures with phenotypic outcomes. The inclusion of these tools would elevate the workflow's sophistication and relevance to TME research.",
+                    "feasibility_comment": "The proposed validation methods, including Laser Capture Microdissection and In Situ Hybridization, are scientifically sound and feasible. These techniques are appropriate for confirming computational predictions and provide high-resolution spatial and molecular insights. However, the workflow could benefit from additional validation strategies, such as functional assays (e.g., CRISPR screens targeting stress-related genes) or organoid models to simulate cell crowding and compression in vitro."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from data acquisition to biological interpretation. It effectively integrates spatial transcriptomics with imaging data to identify cell crowding and metabolic stress zones. The inclusion of spatial modeling and co-expression networks adds depth to the analysis, and the validation steps are well-aligned with the biological narrative. However, the workflow could benefit from explicitly linking the findings to specific tumor phenotypes (e.g., survival, metastasis) earlier in the process.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like CellProfiler, Fiji/ImageJ, and GSEA for image analysis and pathway enrichment. However, it does not include cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which are designed to map spatial phenotypes to tumor outcomes. Incorporating these tools would enhance the ability to link metabolic stress zones to tumor phenotypes and improve the overall sophistication of the analysis.",
+                    "feasibility_comment": "The proposed validation methods, including immunostaining, imaging mass spectrometry, and perturbation experiments, are scientifically sound and feasible. The use of 3D culture systems and microfluidic devices for causal testing is particularly innovative and aligns well with the biological hypotheses. The workflow also emphasizes reproducibility and clear reporting, which strengthens its translational potential."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically coherent and transitions well from raw data acquisition to hypothesis generation. It appropriately integrates spatial transcriptomics, computational modeling, and experimental validation to address the problem of metabolic stress zones caused by cell crowding. However, the workflow could benefit from a more explicit connection between the spatial transcriptomic data and the metabolic modeling, particularly in terms of how spatially resolved gene expression data directly informs the metabolic flux simulations.",
+                    "tools_comment": "While the workflow mentions mainstream tools like CellProfiler, ImageJ, and Flux Balance Analysis (FBA), it lacks recommendations for more specialized tools tailored to TME and spatial phenotype analysis, such as SpaPheno, Squidpy, or TiRank. These tools could enhance the identification of spatially resolved stress biomarkers and improve the biological relevance of the findings. The absence of these state-of-the-art tools limits the workflow's ability to deeply map phenotypes to spatial architectures.",
+                    "feasibility_comment": "The proposed experimental validation steps, including functional assays and gene knockdown studies, are scientifically sound and feasible. The use of fluorescent markers and metabolic sensors aligns well with the goal of validating metabolic stress zones. However, the workflow could benefit from specifying more advanced validation techniques, such as multiplex immunofluorescence (mIF) or spatial proteomics, to strengthen the translational value of the findings."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, transitioning seamlessly from identifying physical crowding zones to linking them with metabolic stress signatures. The biological narrative is coherent, with clear hypotheses about mechanotransduction, metabolic reprogramming, and stress responses. The inclusion of spatial clustering, transcriptomic scoring, and multi-omics validation ensures a robust pipeline for identifying and validating localized metabolic stress zones.",
+                    "tools_comment": "The response demonstrates excellent tool selection, incorporating cutting-edge, phenotype-aware tools like `BayesSpace`, `SpaGCN`, `scFEA`, and `CellChat`. These tools are specifically tailored to spatial and metabolic analyses, aligning well with the task's objectives. The rationale for each tool is clearly explained, such as using `scFEA` for metabolic flux inference and `BayesSpace` for spatial clustering. However, the inclusion of tools like `SpaPheno` or `TiRank` for deeper phenotype mapping could have further elevated the score.",
+                    "feasibility_comment": "The proposed workflow is highly actionable, with clear steps for experimental validation, including spatial metabolomics and immunofluorescence for mechano-markers. The use of 3D spheroids and biocompressible hydrogels for in vitro validation is scientifically sound and feasible. The integration of computational modeling (e.g., agent-based models) adds a predictive dimension, enhancing the translational value. The only minor limitation is the reliance on high-resolution platforms, which may not be accessible in all labs."
+                }
+            }
+        }
+    },
+    {
+        "id": 14,
+        "query": "I want to study how the clonal evolution of tumor cells at the invasive front is restricted or promoted by the spatial distribution of adjacent stromal cells.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, with a clear progression from spatial mapping to interaction analysis, genetic profiling, and experimental validation. Each step builds on the previous one, creating a coherent narrative that aligns with the biological question of tumor-stromal interactions at the invasive front. The inclusion of spatial transcriptomics, receptor-ligand analysis, and phylogenetic reconstruction is scientifically sound and well-justified. However, the workflow could benefit from explicitly linking the spatial architecture findings to the clonal evolution results, ensuring a tighter integration of spatial and genetic insights.",
+                    "tools_comment": "The tools recommended are robust and appropriate for the tasks described. Visium and CARD are excellent choices for spatial mapping, and CellPhoneDB is a reliable tool for receptor-ligand interaction analysis. SCARLET is a strong choice for phylogenetic reconstruction. However, the workflow does not include cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could enhance the depth of phenotype mapping and spatial architecture analysis. Incorporating such tools would elevate the workflow's ability to link spatial and genetic data to tumor phenotypes more directly.",
+                    "feasibility_comment": "The proposed experimental validation steps, including CRISPR-based gene editing and 3D co-culture models, are highly feasible and align well with the computational findings. These methods are standard in the field and provide a robust platform for testing hypotheses generated from the computational analysis. The use of 3D co-culture models is particularly commendable for its physiological relevance. However, the workflow could benefit from a more detailed plan for integrating immune cell dynamics into the co-culture model, as immune interactions are critical in the TME."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from defining research objectives to experimental design, computational modeling, and validation. It effectively integrates spatial and clonal dynamics, which are central to the study of tumor-stromal interactions at the invasive front. The inclusion of lineage tracing, spatial transcriptomics, and multi-omics integration ensures a comprehensive approach to addressing the research question. However, the workflow could benefit from a more explicit discussion of how specific stromal spatial architectures directly influence clonal selection mechanisms.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like 10x Genomics Visium, NanoString GeoMx, and computational tools such as PhyloWGS and SCITE for lineage reconstruction. However, it lacks mention of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to directly link spatial and cellular states to tumor phenotypes. Incorporating these tools would enhance the workflow's ability to uncover phenotype-specific insights, such as survival or drug response predictions. The rationale for the selected tools is sound but could be improved by explicitly linking them to the study's phenotype-driven goals.",
+                    "feasibility_comment": "The proposed experimental and computational approaches are highly feasible and align well with current technological capabilities. The use of CRISPR barcoding, spatial transcriptomics, and agent-based modeling provides a strong foundation for generating actionable biological hypotheses. The validation plan, including in vivo models and patient sample analysis, is robust and ensures translational relevance. However, the workflow could further emphasize the feasibility of scaling these methods for larger patient cohorts or clinical applications."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions coherently from sample collection to data integration and hypothesis generation. It appropriately combines genomic, transcriptomic, and spatial analyses to address the research question. However, the narrative could be strengthened by explicitly linking each step to the specific biological question of how stromal cell spatial distribution influences clonal evolution. For example, the role of spatial transcriptomics in identifying spatially resolved clonal markers could be more explicitly tied to the hypothesis.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, Scanpy, CellPhoneDB, and NicheNet, which are suitable for general transcriptomic and cell-cell interaction analyses. However, it lacks specialized tools tailored for TME-specific spatial and clonal evolution studies, such as SpaPheno for spatial biomarker discovery or TiRank for ranking tumor-stroma interactions by phenotype relevance. Incorporating these tools would enhance the workflow's ability to deeply map phenotype-specific spatial architectures.",
+                    "feasibility_comment": "The proposed validation methods, including co-culture systems and PDX models, are scientifically sound and feasible for studying tumor-stroma interactions. However, the workflow could benefit from additional validation strategies, such as multiplex immunofluorescence (mIF) to validate spatial findings or CRISPR screens to functionally test stromal influence on clonal evolution. These would provide stronger translational value and mechanistic insights."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is exceptionally well-structured and logically transitions from spatial mapping to clonal lineage tracing, functional validation, and integrative modeling. Each phase builds on the previous one, ensuring a coherent narrative from raw data to mechanistic insights. The hypothesis is clearly defined, and the proposed steps are aligned with the research question, focusing on the interplay between stromal architecture and clonal evolution at the invasive front. The inclusion of both spatial and temporal dimensions of tumor evolution is particularly commendable.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools and technologies tailored to the TME and clonal evolution. Tools like Imaging Mass Cytometry (IMC), Visium Spatial Transcriptomics, and TARGET-seq are highly appropriate for spatially resolved and multi-omics analyses. The workflow also integrates advanced computational frameworks (e.g., Seurat, agent-based modeling) for data integration and hypothesis testing. However, while mainstream tools are well-justified, the response could have explicitly mentioned cutting-edge TME-specific tools like SpaPheno or TiRank for spatial phenotype mapping, which would have further strengthened the recommendation.",
+                    "feasibility_comment": "The proposed workflow is ambitious but feasible with adequate resources and expertise. The use of well-established technologies (e.g., IMC, Visium, WES) ensures that the initial phases are achievable. The functional validation steps, including 3D micro-niche modeling and in vivo barcoded models, are scientifically sound and provide a clear path to test hypotheses generated in earlier phases. However, the resource-intensive nature of the project and the need for multidisciplinary collaboration may pose logistical challenges. The wet-lab validation strategies are robust and align well with the biological questions posed."
+                }
+            }
+        }
+    },
+    {
+        "id": 15,
+        "query": "How would you utilize graph theory to identify stable \"multicellular communities\" in the TME and define their distinct functional roles?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 8.0,
+                "feasibility": 8.5,
+                "rationale": {
+                    "logic_comment": "The workflow is logically coherent and transitions well from computational identification of multicellular communities to their functional annotation and experimental validation. The use of graph theory for spatial mapping is scientifically sound, and the progression to clustering and functional annotation is appropriate. However, the workflow could benefit from a more explicit explanation of how the identified communities will be linked to tumor phenotypes such as survival or drug response, which is a critical aspect of TME research.",
+                    "tools_comment": "The recommendation of CytoCommunity for identifying tissue community networks (TCNs) is appropriate and aligns with the task's focus on graph theory. However, the workflow does not include more advanced or specialized tools like SpaPheno or TiRank, which are designed to directly link spatial or cellular states to tumor phenotypes. While the tools mentioned are robust, they lack the cutting-edge specificity required for deep phenotype mapping in the TME.",
+                    "feasibility_comment": "The proposed experimental validation methods, including immunohistochemistry and 3D co-culture models, are scientifically sound and feasible. These methods are well-suited for validating spatial relationships and functional roles of multicellular communities. However, the workflow could be strengthened by suggesting additional validation techniques, such as multiplex immunofluorescence (mIF) for higher-dimensional spatial validation or CRISPR screens for functional perturbation studies."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw data preprocessing to high-level phenotype association. The use of graph theory to model cellular interactions and identify multicellular communities is scientifically coherent and well-justified. The inclusion of ligand-receptor interactions, spatial proximity, and gene co-expression as edge definitions ensures biological relevance. The iterative refinement step further strengthens the workflow's adaptability to complex datasets.",
+                    "tools_comment": "The workflow recommends robust tools like CellPhoneDB and NicheNet for ligand-receptor interactions, which are appropriate for TME studies. However, it does not mention cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which could enhance the phenotype mapping and spatial analysis. While mainstream tools like Cytoscape and NetworkX are suitable for graph visualization, the absence of specialized tools for spatially resolved biomarker discovery or deep phenotype mapping limits the workflow's sophistication.",
+                    "feasibility_comment": "The proposed validation strategies, including stability analysis, functional perturbation, and cross-dataset validation, are scientifically sound and feasible. The integration of clinical data to correlate community features with patient outcomes adds translational value. However, the workflow could benefit from specifying experimental validation methods, such as multiplex immunofluorescence (mIF) or spatial proteomics, to directly validate the identified communities and their functional roles."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from data collection to high-level biological insights. The use of graph theory to model cell-cell interactions is scientifically coherent and well-justified, particularly in the context of the TME's spatial and functional complexity. The inclusion of stability analysis and functional role definition further strengthens the narrative, ensuring that the identified communities are biologically meaningful and actionable.",
+                    "tools_comment": "The response recommends robust mainstream tools and methods, such as Louvain/Leiden for community detection and gene set enrichment analysis for functional role definition. However, it lacks explicit mention of cutting-edge, TME-specific tools like SpaPheno, scPER, or CytoCommunity, which are designed to integrate spatial and phenotypic data more effectively. Incorporating such tools would elevate the workflow's ability to map TME-specific phenotypes and interactions.",
+                    "feasibility_comment": "The proposed validation methods, including multiplex immunofluorescence and functional assays, are highly feasible and align well with the biological hypotheses generated by the workflow. The emphasis on clinical correlation adds translational value, making the findings relevant for therapeutic and prognostic applications. However, the response could benefit from a more detailed discussion of how perturbation studies (e.g., drug treatments) would be experimentally validated."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, transitioning seamlessly from raw data integration to high-level phenotype association. The use of multiplex graph theory to model the TME as a multi-layer network is scientifically coherent and innovative. The inclusion of spatial, signaling, and phenotypic similarity layers ensures a comprehensive representation of the TME. The stepwise approach to identifying stable multicellular communities (MCCs) and annotating their functional roles is rigorous and biologically meaningful. The narrative is consistent and aligns well with the goal of linking TME architecture to tumor phenotypes.",
+                    "tools_comment": "The model recommends a mix of cutting-edge and mainstream tools, with a strong emphasis on TME-specific methodologies. Tools like CellChat and NicheNet are appropriately used for ligand-receptor signaling, while advanced graph-based algorithms (Leiden, Infomap) are applied for community detection. However, the response could have explicitly mentioned more specialized tools like SpaPheno or TiRank, which are designed for spatial and phenotype-aware analysis. The rationale for tool selection is clear and biologically grounded, but the absence of these state-of-the-art tools slightly lowers the score.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and leads to actionable biological insights. The validation plan, including correlation with clinical outcomes and perturbation analysis, is robust and scientifically sound. The use of multiplexed imaging and murine models for experimental validation is appropriate and aligns with current best practices in TME research. The experimental design is well-detailed, with a clear focus on generating clinically relevant hypotheses. The only minor critique is that the response could have elaborated more on the scalability of the approach across larger cohorts or different cancer types."
+                }
+            }
+        }
+    },
+    {
+        "id": 16,
+        "query": "Propose a logic for analyzing the decay dynamics of ligand-receptor interactions as a function of spatial distance within a complex tissue section.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from identifying ligand-receptor interactions using scRNA-seq to spatial analysis and validation. The scientific narrative is coherent, emphasizing the importance of spatial context in understanding ligand-receptor dynamics and linking these to potential biological outcomes. The inclusion of spatial decay dynamics as a key focus is innovative and biologically relevant.",
+                    "tools_comment": "The model recommends advanced tools like SpaPheno for spatial biomarker identification, which is highly appropriate for the task. However, while CellPhoneDB is a robust choice for ligand-receptor interaction prediction, it is not the most cutting-edge tool for TME-specific dynamics. Tools like scPER or CytoCommunity could have been mentioned for a more phenotype-aware approach. Nonetheless, the tool selection is strong and well-justified.",
+                    "feasibility_comment": "The proposed validation strategy, including techniques like immunohistochemistry and fluorescence in situ hybridization, is scientifically sound and feasible. The use of the Visium protocol for spatial transcriptomics validation is particularly appropriate, ensuring that computational predictions are robustly confirmed. The workflow leads to actionable biological hypotheses and provides a clear path for experimental validation."
+                }
+            },
+            "model2": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from tissue preparation to high-level biological interpretation. It provides a clear path from raw data acquisition (spatial transcriptomics/proteomics) to modeling ligand-receptor decay dynamics and integrating these findings with tissue context. However, the workflow could benefit from a more explicit explanation of how the decay dynamics directly link to functional phenotypes, such as tumor progression or immune evasion, to strengthen the biological narrative.",
+                    "tools_comment": "The suggested tools are robust and widely used in spatial and ligand-receptor interaction analysis (e.g., CellPhoneDB, NicheNet, Seurat, Scanpy). However, the workflow does not include cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to deeply map spatial and cellular phenotypes to tumor-specific outcomes. Incorporating such tools would enhance the workflow's ability to uncover nuanced TME-phenotype relationships.",
+                    "feasibility_comment": "The proposed validation methods, such as proximity ligation assays and CRISPR-based perturbations, are scientifically sound and feasible. These approaches align well with the goal of validating spatial ligand-receptor interactions. However, the workflow could be improved by suggesting more advanced validation techniques, such as spatially resolved transcriptomics validation (e.g., Slide-seq) or organoid models to mimic tissue architecture and test functional outcomes of decay dynamics."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.5,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from sample preparation to computational analysis and biological interpretation. However, it lacks a clear connection to specific tumor microenvironment (TME) contexts, such as how ligand-receptor decay dynamics might influence tumor phenotypes like survival or metastasis. Additionally, the workflow does not explicitly address how spatial decay dynamics could be linked to functional outcomes in the TME, which would strengthen the biological narrative.",
+                    "tools_comment": "The response suggests general tools like ImageJ for image processing and R/Python for statistical modeling, which are robust but not specialized for TME-specific spatial analysis. It misses the opportunity to recommend state-of-the-art tools like SpaPheno or Squidpy, which are designed for spatially resolved phenotypic analysis and could provide deeper insights into ligand-receptor interactions in the TME. Including such tools would elevate the recommendation to a more expert level.",
+                    "feasibility_comment": "The proposed workflow is feasible and includes appropriate experimental controls and validation steps, such as proximity ligation assays and FRET. However, it could benefit from suggesting more advanced validation techniques like multiplex immunofluorescence (mIF) or spatial transcriptomics, which are increasingly used in TME studies to validate spatial interactions and their functional implications. These additions would enhance the translational value of the workflow."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw spatial data to biologically meaningful metrics like distance-decay constants and interaction probabilities. The inclusion of physiologically relevant distance bins, dynamic parameter estimation, and spatial autocorrelation analysis ensures a comprehensive approach to modeling ligand-receptor interactions. The framework is well-grounded in biophysical principles and integrates spatial and molecular data effectively. However, the logic could be slightly improved by explicitly addressing potential confounders such as tissue heterogeneity or technical artifacts in spatial data acquisition.",
+                    "tools_comment": "The response recommends a mix of cutting-edge and mainstream tools, such as CellChat, CellPhoneDB, and Moran's I/LISA statistics, which are appropriate for analyzing ligand-receptor interactions in spatial contexts. While the workflow does not explicitly mention highly specialized tools like SpaPheno or TiRank, the proposed methods (e.g., Bayesian hierarchical modeling, Ripley's K-function) are robust and align well with the task's objectives. The pseudocode implementation is also a strong point, showcasing practical computational strategies. However, the inclusion of tools like SpaPheno for spatial biomarker identification or scPER for phenotype alignment could elevate the workflow further.",
+                    "feasibility_comment": "The proposed validation methods, including targeted spatial proteomics and perturbation experiments, are scientifically sound and feasible. The integration of ECM density maps, diffusion barriers, and metabolic gradients adds depth to the analysis and enhances biological interpretability. The experimental validation loop is well-designed to test the model's predictions, and the use of negative controls and known benchmarks ensures robust quality control. However, the feasibility could be slightly constrained by the availability of high-resolution spatial data and the technical challenges of multi-modal integration."
+                }
+            }
+        }
+    },
+    {
+        "id": 17,
+        "query": "How can we identify the fundamental epigenetic differences between \"immune hot\" and \"immune cold\" spatial niches using multi-modal spatial data?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically coherent and transitions well from spatial transcriptomics data processing to identifying epigenetic differences between 'immune hot' and 'immune cold' niches. The steps are well-structured, and the biological narrative is consistent. However, the workflow could benefit from a more explicit integration of spatial and epigenetic data, as the connection between transcriptomics and epigenetic characterization is somewhat underdeveloped. Additionally, the rationale for clustering methods like Louvain is sound but lacks justification for why it is preferred over other clustering algorithms in this specific context.",
+                    "tools_comment": "The tools recommended, such as Visium and CARD, are robust and widely used in spatial transcriptomics and deconvolution. However, the workflow does not include cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to link spatial and cellular states to tumor phenotypes. Including such tools would enhance the ability to uncover deeper phenotype-specific insights. The use of mainstream tools like Louvain clustering is appropriate but not specialized for TME-phenotype mapping.",
+                    "feasibility_comment": "The proposed experimental validation using 3D co-culture models is scientifically sound and feasible. It aligns well with the computational findings and provides a robust platform for studying functional interactions in 'immune hot' and 'immune cold' niches. However, the workflow could benefit from additional validation strategies, such as multiplex immunofluorescence (mIF) or CRISPR screens, to further confirm the epigenetic regulators identified computationally. Overall, the validation plan is actionable but could be expanded for greater robustness."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw data acquisition to high-level biological insights. The stepwise approach ensures that each layer of data (transcriptomics, epigenomics, imaging) contributes to a coherent narrative about the epigenetic differences between immune hot and cold niches. The inclusion of multi-omics integration and functional validation strengthens the scientific coherence. However, the workflow could benefit from explicitly addressing potential challenges in aligning spatial data across modalities, which is a known bottleneck in such studies.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, Scanpy, and SCENIC, which are well-suited for transcriptomics and regulatory network analysis. However, it lacks explicit mention of cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which could enhance the phenotype mapping and spatial architecture analysis. For example, SpaPheno could be used to identify spatially resolved biomarkers predictive of immune niche states, and TiRank could help rank transcriptional programs driving immune phenotypes. The absence of these tools slightly limits the workflow's ability to deeply map TME-phenotype interactions.",
+                    "feasibility_comment": "The proposed validation methods, including CRISPR-based perturbations, organoid models, and in vivo studies, are scientifically sound and actionable. The use of multiplex imaging and co-culture systems aligns well with the goal of understanding immune niche dynamics. The workflow also considers translational aspects, such as biomarker discovery and correlation with clinical outcomes, which enhances its feasibility. However, the reliance on advanced spatial epigenomics techniques like CUT&RUN or Slide-seq may pose technical challenges, particularly in terms of tissue quality and resolution, which should be acknowledged."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from sample collection to high-level phenotype association. It incorporates spatial transcriptomics, epigenomics, and proteomics to address the task comprehensively. The inclusion of multimodal integration and validation steps ensures a robust approach to identifying epigenetic differences. However, the workflow could benefit from explicitly linking the proposed analyses to specific tumor phenotypes, such as survival or drug response, to strengthen the biological narrative.",
+                    "tools_comment": "The workflow recommends mainstream tools like Seurat and Harmony for multimodal integration, which are robust but not specifically tailored for TME-phenotype mapping. It misses the opportunity to include cutting-edge tools like SpaPheno or scPER, which are designed to link spatial and cellular states to tumor phenotypes. Incorporating such tools would enhance the precision and relevance of the analysis, especially in the context of immune niches.",
+                    "feasibility_comment": "The proposed validation methods, including CRISPR-based gene editing and functional assays, are scientifically sound and feasible. These approaches provide actionable hypotheses and allow for the confirmation of causative relationships. The workflow also emphasizes iterative refinement, which is a strength. However, the feasibility of spatial epigenomics techniques like spatial ATAC-seq may be limited by current technological constraints, and this should be acknowledged."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, transitioning seamlessly from hypothesis generation to experimental design, data acquisition, computational analysis, and validation. The hypothesis that 'immune cold' niches are actively maintained by distinct epigenetic landscapes is well-justified and aligns with current knowledge in immuno-oncology. The stepwise breakdown of spatial segmentation, multi-modal data integration, and epigenetic analysis is scientifically coherent and methodologically robust. The inclusion of spatial interaction inference and regulatory network analysis further strengthens the biological narrative, ensuring that the workflow addresses both cell-intrinsic and cell-extrinsic factors driving immune exclusion.",
+                    "tools_comment": "The response recommends a mix of cutting-edge and mainstream tools, with a strong emphasis on phenotype-aware algorithms. Tools like Seurat, Squidpy, and MCMICRO are appropriately suggested for spatial data integration, while SCENIC+ is highlighted for gene regulatory network inference. The mention of spatial ATAC-seq and ligand-receptor analysis tools like CellChat and NicheNet demonstrates a deep understanding of the field. However, the response could have explicitly mentioned more specialized tools like SpaPheno or TiRank for spatial phenotype mapping, which would have elevated the score further. Nonetheless, the rationale for each tool is well-articulated, linking them directly to the biological questions being addressed.",
+                    "feasibility_comment": "The proposed validation strategies are highly actionable and scientifically sound. The use of multiplexed imaging for histone modifications and RNAscope for spatial validation is appropriate and feasible with current technologies. The in vitro 3D co-culture models and in vivo perturbation studies are well-designed to test causative hypotheses, bridging the gap between computational predictions and functional biology. The focus on generating a spatial epigenetic atlas and identifying therapeutic targets ensures translational relevance. However, the reliance on emerging spatial ATAC-seq technologies may pose practical challenges due to their limited availability and resolution, which could slightly impact feasibility in certain settings."
+                }
+            }
+        }
+    },
+    {
+        "id": 18,
+        "query": "I want to evaluate the predictive value of the \"perivascular niche\" architecture for the localized penetration efficiency of chemotherapeutic agents.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from spatial mapping to functional validation and predictive modeling. Each step builds on the previous one, maintaining a coherent biological narrative focused on the perivascular niche's role in chemotherapeutic penetration. The inclusion of spatial transcriptomics, cell interaction profiling, and functional validation ensures a comprehensive approach to addressing the research question.",
+                    "tools_comment": "The tool recommendations are highly professional and tailored to the task. The inclusion of cutting-edge tools like TiRank, Beyondcell, and SpaPheno demonstrates a deep understanding of the state-of-the-art methodologies for linking spatial and cellular states to tumor phenotypes. The rationale for each tool is clearly explained, such as using SpaPheno for predictive modeling and Beyondcell for identifying niche-specific drug vulnerabilities. This specificity and alignment with the research objective are exemplary.",
+                    "feasibility_comment": "The proposed workflow is biologically insightful and translationally feasible. The use of CRISPR for functional validation and spatial transcriptomics for mapping ensures that the findings can be experimentally validated. The integration of machine learning for predictive modeling adds a layer of clinical relevance, making the workflow actionable for therapeutic strategy development. However, the feasibility of implementing all steps in a single study may depend on resource availability and expertise."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from hypothesis generation to experimental validation and computational modeling. The inclusion of both in vitro and in vivo models, as well as the integration of imaging, drug penetration assays, and computational simulations, ensures a comprehensive approach. However, the workflow could benefit from explicitly addressing potential confounding factors, such as tumor heterogeneity or systemic drug metabolism, which might influence the results.",
+                    "tools_comment": "The workflow recommends robust tools for imaging (e.g., confocal microscopy, multiphoton microscopy) and image analysis (e.g., ImageJ, CellProfiler), as well as advanced computational modeling techniques. However, it lacks mention of cutting-edge, TME-specific tools like SpaPheno or scPER, which could enhance the spatial and phenotypic resolution of the analysis. Incorporating such tools would elevate the workflow's ability to link PVN architecture to drug penetration efficiency more precisely.",
+                    "feasibility_comment": "The proposed experimental design is highly feasible and well-grounded in current methodologies. The use of 3D co-culture models, ex vivo tumor slices, and in vivo validation ensures translational relevance. The inclusion of mass spectrometry imaging and mathematical modeling further strengthens the validation pipeline. However, the workflow could explicitly outline the timeline and resource requirements for implementing these steps, as well as potential challenges in scaling the approach for clinical applications."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from hypothesis development to in silico modeling, experimental validation, and in vivo studies. The inclusion of omics analysis and data integration further strengthens the biological narrative, ensuring a comprehensive evaluation of the perivascular niche's role in drug penetration. However, the workflow could benefit from explicitly addressing potential confounding factors, such as tumor heterogeneity or systemic drug clearance, which might influence the results.",
+                    "tools_comment": "The workflow recommends robust and widely used tools like COMSOL Multiphysics and MATLAB for in silico modeling, which are appropriate for simulating drug diffusion. However, it does not mention cutting-edge, TME-specific tools like SpaPheno or scPER, which could enhance the analysis of spatial architectures and their phenotypic implications. Incorporating such tools would elevate the workflow's ability to link niche architecture to drug penetration efficiency in a more phenotype-aware manner.",
+                    "feasibility_comment": "The proposed experimental validation steps, including 3D in vitro models and in vivo studies, are scientifically sound and feasible. The use of advanced imaging techniques and omics analysis ensures actionable biological insights. The workflow also considers ethical compliance and the inclusion of replicates and controls, which enhances its translational value. However, the feasibility of integrating all data into a predictive framework using machine learning could be challenging without specifying the computational resources and expertise required."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.7,
+                "rationale": {
+                    "logic_comment": "The workflow is exceptionally well-structured, with a clear progression from hypothesis generation to experimental validation. It logically transitions from establishing models with controlled PVN heterogeneity to high-resolution spatial mapping, data integration, and functional validation. The inclusion of both in vivo and ex vivo systems ensures comprehensive coverage of the biological question. The scientific narrative is coherent, and the steps are meticulously designed to address the core hypothesis about PVN architecture and drug penetration.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools and methodologies. The use of multiplexed immunofluorescence (mIF) for spatial phenotyping, mass spectrometry imaging (MSI) for drug distribution, and advanced image analysis pipelines (e.g., QuPath, HALO) are highly appropriate for the task. While mainstream tools like QuPath and HALO are mentioned, the workflow could have been further enhanced by explicitly recommending TME-specific tools like SpaPheno or Squidpy for spatial data integration and phenotype mapping. However, the rationale for the selected tools is robust and well-aligned with the biological objectives.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and translationally relevant. The use of GEMMs, PDXs, and precision-cut tissue slices ensures that the findings are biologically and clinically meaningful. The functional validation steps, including in vivo and ex vivo perturbation studies, are well-designed to test causality and the predictive power of the model. The inclusion of clinically translatable metrics, such as the 'PVN Penetration Resistance Score,' adds significant value. The experimental design is realistic, and the proposed methods are well-supported by current technologies and resources."
+                }
+            }
+        }
+    },
+    {
+        "id": 19,
+        "query": "Establish a computational logic to identify \"necrotic center gradients\" in tissue sections without relying on predefined morphological annotations.",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from spatial transcriptomics data acquisition to biological validation. The use of spatial transcriptomics as a foundation for identifying necrotic gradients is scientifically coherent, and the integration of bulk RNA-seq data adds valuable context. The stepwise approach ensures that each phase builds upon the previous one, culminating in actionable biological insights. However, the workflow could benefit from a more detailed explanation of how necrotic gradients are computationally defined and quantified.",
+                    "tools_comment": "The tool recommendations are highly professional and phenotype-aware. The inclusion of SpaPheno for unbiased spatial biomarker identification and TiRank for integrating bulk RNA-seq data with spatial transcriptomics is particularly commendable. These tools are state-of-the-art and well-suited for the task. However, the workflow could have further strengthened its toolset by mentioning additional specialized tools like scPER or DEGAS for deeper phenotype mapping.",
+                    "feasibility_comment": "The proposed validation strategy is scientifically sound and feasible. The use of 3D tumor-immune-stromal co-culture models is an excellent choice for studying necrotic gradients in a biologically relevant context. However, the workflow could have elaborated on specific markers or experimental readouts to validate the computational findings, such as mIF for spatial protein expression or CRISPR screens to test functional relevance."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw data acquisition to high-level phenotype association. The inclusion of spatial transcriptomics and hypoxia-related gene signatures aligns well with the biological narrative of identifying necrotic gradients. The use of graph-based modeling and gradient scoring further strengthens the scientific coherence, as these methods are well-suited for capturing spatial transitions and disruptions in tissue architecture.",
+                    "tools_comment": "While the workflow recommends robust tools like Seurat, Scanpy, and STUtility for spatial transcriptomics, it lacks mention of cutting-edge, TME-specific tools such as SpaPheno or TiRank, which could enhance the phenotype mapping process. The rationale for the chosen tools is sound, but the absence of specialized algorithms for deep phenotype mapping slightly limits the workflow's sophistication.",
+                    "feasibility_comment": "The proposed validation methods, including comparison with pathologist annotations and biomarker staining, are scientifically sound and feasible. The iterative refinement and external testing steps ensure robustness and generalizability. However, the workflow could benefit from suggesting advanced wet-lab validation techniques like multiplex immunofluorescence (mIF) or spatial proteomics to further validate the computational findings."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically coherent and transitions well from raw data acquisition to high-level biological insights. The inclusion of preprocessing, feature extraction, and gradient detection steps is appropriate for the task. However, the workflow lacks a clear explanation of how the extracted features (e.g., texture, color decomposition) are quantitatively linked to necrotic gradients. Additionally, while the use of unsupervised machine learning models is mentioned, the rationale for their selection and how they specifically address the problem of necrotic gradient detection is not fully elaborated.",
+                    "tools_comment": "The workflow suggests mainstream tools and techniques (e.g., texture analysis, clustering, KDE) that are robust but not specialized for TME-specific or necrosis-specific analysis. It does not recommend state-of-the-art tools like SpaPheno or TiRank, which could provide more advanced spatial and phenotype-aware insights. For example, SpaPheno could be used to identify spatial biomarkers associated with necrotic regions, and TiRank could help rank tissue regions by their necrotic potential. The absence of such tools limits the depth of phenotype mapping in this workflow.",
+                    "feasibility_comment": "The proposed validation steps, including expert review by pathologists and comparative analysis with predefined annotations, are scientifically sound and feasible. However, the workflow could benefit from suggesting specific wet-lab validation techniques, such as multiplex immunofluorescence (mIF) to confirm necrotic markers or spatial transcriptomics to correlate computational findings with molecular data. These additions would strengthen the translational value of the workflow."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from raw spatial and molecular data to necrotic gradient identification. The use of spatial graphs, radial profiles, and pseudo-time trajectory inference is scientifically coherent and aligns well with the hypothesis of concentric molecular/structural gradients. The inclusion of gradient validation steps (e.g., Mann-Kendall trend test, Rayleigh test) ensures robust detection of necrotic centers. However, the framework could benefit from a clearer explanation of how the multi-modal features are integrated into a unified decision-making process for necrotic center identification.",
+                    "tools_comment": "The response recommends advanced tools and methodologies tailored to the task, such as pseudo-time trajectory inference (Slingshot/PAGA), spatial graph metrics, and gradient field topology analysis. While not explicitly naming tools like SpaPheno or TiRank, the described methods align closely with their functionalities, particularly in spatial gradient analysis and phenotype association. The use of GPU acceleration and patch-based processing for scalability is commendable. However, explicitly referencing state-of-the-art tools like SpaPheno or scPER for spatial phenotype mapping would have further strengthened the recommendation.",
+                    "feasibility_comment": "The proposed workflow is biologically insightful and provides actionable hypotheses, such as the identification of necrotic centers and their associated molecular gradients. The validation steps, including enrichment analysis of necrosis pathways and correlation with known markers, are scientifically sound and feasible. The use of retrospective validation and physical gradient continuity checks ensures robustness. However, the wet-lab validation plan could be more explicitly detailed, such as proposing specific experimental techniques (e.g., multiplex immunofluorescence or spatial transcriptomics) to validate the computational findings."
+                }
+            }
+        }
+    },
+    {
+        "id": 20,
+        "query": "How can spatial multi-omics be used to infer the topological impact of \"oxygen diffusion limits\" on the functional exhaustion of infiltrating T cells?",
+        "evaluations": {
+            "model1": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates a clear and logical progression from spatial transcriptomics analysis to experimental validation. The scientific narrative is coherent, starting with identifying spatial niches of oxygen diffusion limits, followed by clustering to pinpoint immune niches, and concluding with wet-lab validation. The inclusion of both computational and experimental approaches ensures a robust investigation of the biological question. However, the workflow could benefit from a more explicit explanation of how oxygen diffusion limits are quantitatively modeled or inferred from spatial transcriptomics data.",
+                    "tools_comment": "The tool recommendations are highly relevant and professional, with the inclusion of state-of-the-art tools like TiRank and SpaPheno, which are specifically designed for spatial and phenotype-associated analyses. These tools are well-suited for uncovering spatial biomarkers and integrating spatial and bulk RNA-seq data. The rationale for their use is clearly articulated. However, the workflow could have further strengthened its toolset by mentioning additional advanced tools like scPER or DEGAS for deeper phenotype mapping.",
+                    "feasibility_comment": "The proposed validation methods, including immunohistochemistry, immunofluorescence, and 3D co-culture models, are scientifically sound and feasible. These methods are well-aligned with the biological question and provide a strong basis for validating the computational findings. The use of 3D co-culture models is particularly commendable as it allows for a controlled study of oxygen diffusion limits in a simulated tumor microenvironment. However, the feasibility could be slightly improved by discussing potential challenges, such as the technical difficulty of accurately modeling oxygen gradients in vitro."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is scientifically coherent and logically transitions from defining the biological question to generating actionable insights. The inclusion of spatial transcriptomics, proteomics, and metabolomics is well-justified for studying the interplay between oxygen diffusion and T cell exhaustion. The stepwise approach ensures that each layer of data contributes to the overarching hypothesis, and the integration of oxygen gradient measurements with multi-omics data is particularly strong. However, the workflow could benefit from a more explicit discussion of how spatial resolution limitations might impact the interpretation of oxygen diffusion gradients.",
+                    "tools_comment": "The response recommends robust tools like 10x Genomics Visium, NanoString GeoMx DSP, and Slide-seq for spatial transcriptomics, as well as Imaging Mass Cytometry and MALDI for proteomics and metabolomics. While these are mainstream and reliable, the absence of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank limits the workflow's ability to deeply map phenotype-specific spatial architectures. For example, SpaPheno could have been suggested to identify spatial biomarkers predictive of T cell exhaustion, or TiRank to rank spatially resolved phenotypes. The tool selection is solid but not fully optimized for phenotype-aware analysis.",
+                    "feasibility_comment": "The proposed validation strategies, including hypoxia chambers for in vitro models and engineered hypoxic gradients in vivo, are scientifically sound and feasible. These approaches align well with the biological question and provide a clear path for hypothesis testing. The inclusion of functional assays (e.g., cytokine production, killing assays) strengthens the translational potential. However, the response could have elaborated on the challenges of scaling these validations or addressing potential confounders in the in vivo models, such as variability in tumor vascularization."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from sample preparation to high-level phenotype association. It effectively integrates spatial multi-omics data to address the biological question of oxygen diffusion limits and T cell exhaustion. The inclusion of spatial transcriptomics, proteomics, and metabolomics ensures a comprehensive approach to understanding the tumor microenvironment. The stepwise progression from data acquisition to computational modeling and validation is scientifically coherent and aligns with the study's objectives.",
+                    "tools_comment": "The workflow recommends robust and widely used tools like Seurat, Monocle, and Scanpy for multi-omics integration, which are appropriate but not specialized for TME-specific phenotype mapping. The absence of cutting-edge tools such as SpaPheno, scPER, or TiRank, which are designed to link spatial or cellular states to phenotypes, limits the score. Including these tools could enhance the workflow's ability to identify spatially resolved biomarkers or directly associate T cell exhaustion with hypoxia-driven phenotypes.",
+                    "feasibility_comment": "The proposed validation methods, including functional assays under hypoxic conditions and genetic/pharmacological interventions, are scientifically sound and feasible. The workflow's translational potential is strong, as it incorporates clinical correlation and therapeutic targeting, making it actionable for real-world applications. However, the feasibility of integrating spatial metabolomics data with transcriptomics and proteomics could be challenging due to technical and computational complexities, which should be acknowledged."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.7,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, seamlessly integrating spatial multi-omics, biophysical modeling of oxygen diffusion, and T cell exhaustion biology. The hypothesis is well-defined, and the transition from data acquisition to computational modeling and validation is scientifically coherent. The use of direct hypoxia markers (e.g., pimonidazole) and spatial modeling to infer causality is particularly strong. The narrative is consistent and biologically plausible, addressing both direct and indirect effects of hypoxia on T cell exhaustion.",
+                    "tools_comment": "The response recommends state-of-the-art tools and platforms tailored to the TME and spatial biology. Tools like Seurat, NicheNet, and GAMs are robust for spatial and transcriptomic analysis, while the inclusion of advanced spatial modeling tools like Misty and Ripley's K-function demonstrates a deep understanding of spatial statistics. However, the response could have explicitly mentioned more specialized tools like SpaPheno or TiRank for phenotype mapping, which would have further elevated the recommendation score. Nonetheless, the rationale for each tool is well-articulated and biologically grounded.",
+                    "feasibility_comment": "The proposed validation strategies are highly actionable and scientifically sound. The use of murine models, vascular normalization, and oxygen supplementation experiments are well-aligned with the hypothesis and provide clear paths to test causality. The inclusion of ex vivo tissue slice cultures for functional assays adds another layer of validation, ensuring translational relevance. The workflow is feasible with current technologies and provides a clear roadmap for experimental execution."
+                }
+            }
+        }
+    },
+    {
+        "id": 21,
+        "query": "At the single-cell level, how can we define the key metabolic checkpoints that occur as a T cell transitions from an \"activated\" to a \"terminally exhausted\" state?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from data acquisition to biological validation. It follows a coherent narrative, starting with scRNA-seq to capture transcriptional states, progressing through cell type annotation, regulatory network inference, and ligand-receptor analysis, and culminating in spatial transcriptomics for validation. However, the workflow lacks a more explicit focus on metabolic pathway-specific tools or methods, which are critical for identifying metabolic checkpoints. The inclusion of metabolic flux analysis or integration with metabolomics data would strengthen the biological narrative.",
+                    "tools_comment": "The tools recommended (e.g., Seurat, SCENIC, CellPhoneDB) are robust and widely used but are not specialized for metabolic checkpoint analysis. The workflow misses phenotype-aware tools like scDEAL or DEGAS, which could directly link metabolic states to T cell phenotypes. Additionally, tools like SpaPheno or BeyondCell could have been suggested for spatially resolved metabolic biomarker identification. While the tools are appropriate for general single-cell and spatial analysis, they lack the specificity needed for deep metabolic checkpoint interrogation.",
+                    "feasibility_comment": "The proposed validation using spatial transcriptomics is scientifically sound and feasible, as it integrates spatial context with gene expression data. However, the workflow does not mention complementary validation methods such as metabolomics, CRISPR screens targeting metabolic genes, or functional assays to directly test the role of identified checkpoints. Including these would enhance the translational value and provide more actionable biological insights."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental design to data collection, analysis, and validation. It captures the complexity of T cell metabolic transitions and integrates multiple single-cell modalities (e.g., scRNA-seq, scATAC-seq, metabolomics) to provide a comprehensive view. The inclusion of pseudotime analysis and multi-omics integration ensures a robust approach to identifying dynamic metabolic checkpoints. However, the workflow could benefit from explicitly addressing potential confounders, such as heterogeneity in T cell subsets or tumor microenvironment influences.",
+                    "tools_comment": "The workflow recommends a mix of mainstream tools (e.g., Seurat, Monocle, Harmony) and advanced multi-omics integrative tools like MOFA+. While these are robust and widely used, the response does not mention specialized tools tailored to TME-phenotype interactions, such as SpaPheno, scPER, or TiRank, which could enhance the identification of spatially or phenotypically relevant metabolic checkpoints. The rationale for tool selection is sound but could be improved by incorporating cutting-edge TME-specific algorithms.",
+                    "feasibility_comment": "The proposed validation strategies, including in vitro functional assays, CRISPR perturbations, and animal models, are scientifically sound and actionable. The use of metabolic inhibitors and adoptive transfer experiments aligns well with the goal of defining and targeting metabolic checkpoints. The workflow also considers translational aspects, such as therapeutic targeting and clinical diagnostics, which enhance its feasibility and relevance. However, the scalability of single-cell metabolomics and proteomics for large sample sizes could pose practical challenges."
+                }
+            },
+            "model3": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental design to bioinformatics analysis and validation. It effectively integrates multiple single-cell technologies (scRNA-seq, scATAC-seq, single-cell metabolomics) to capture the metabolic and regulatory landscape of T cell exhaustion. The inclusion of trajectory analysis and gene regulatory network inference is particularly strong, as these methods are essential for understanding dynamic transitions. However, the workflow could benefit from explicitly addressing potential confounders, such as heterogeneity in T cell subsets or the influence of the tumor microenvironment on metabolic states.",
+                    "tools_comment": "The workflow recommends robust mainstream tools like Seurat, Scanpy, Monocle, and SCENIC, which are appropriate for clustering, trajectory analysis, and GRN inference. However, it lacks mention of more specialized tools tailored for TME or metabolic phenotype mapping, such as SpaPheno or scPER, which could enhance the identification of spatially or metabolically distinct T cell states. Incorporating these tools would elevate the workflow's ability to link metabolic checkpoints to functional phenotypes in the TME.",
+                    "feasibility_comment": "The proposed validation strategies, including CRISPR-based gene editing and in vivo studies, are scientifically sound and feasible. The inclusion of patient-derived T cells for clinical correlation strengthens the translational potential of the findings. However, the workflow could further discuss the challenges of single-cell metabolomics, such as low sensitivity and throughput, and propose strategies to mitigate these limitations (e.g., pooling strategies or advanced mass spectrometry techniques)."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 9.2,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and scientifically coherent. It transitions seamlessly from hypothesis generation to discovery and validation phases. The use of longitudinal single-cell multi-omics to capture dynamic changes in metabolism, epigenetics, and transcriptomics is well-justified for studying the activation-to-exhaustion continuum. The inclusion of both in vivo and in vitro models ensures physiological relevance and experimental control. The checkpoints are clearly defined with specific criteria, and the integration of computational tools to infer metabolic flux and regulatory networks is appropriate for the research question.",
+                    "tools_comment": "The response demonstrates a strong understanding of state-of-the-art tools for single-cell analysis and metabolic inference. Tools like Monocle3, Slingshot, and PAGA for trajectory inference, Signac and Cicero for regulatory network analysis, and scFEA and Compass for metabolic flux estimation are highly relevant and cutting-edge. However, the response could have further strengthened its recommendation by explicitly mentioning TME-specific tools like SpaPheno or scPER, which could provide additional insights into the spatial and phenotypic context of T cell exhaustion within the tumor microenvironment.",
+                    "feasibility_comment": "The proposed validation strategies are robust and feasible. The use of CRISPR-based genetic perturbation, Seahorse/XF analysis, stable isotope tracing, and pharmacological inhibition are standard and well-established methods for studying metabolic pathways. The integration of in vivo fitness assays and synergy testing with checkpoint blockade therapies adds translational value. Cross-validation with human TILs ensures clinical relevance, and the identification of druggable nodes aligns with the ultimate goal of therapeutic intervention. However, the feasibility of single-cell metabolomics (e.g., LIVE-seq) may be limited by current technological constraints, which could pose challenges in some experimental setups."
+                }
+            }
+        }
+    },
+    {
+        "id": 22,
+        "query": "Design a logic to identify the critical signaling checkpoints that drive B cells to differentiate into plasma cells rather than regulatory B cells (Bregs) within the TME.",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from identifying B cell subtypes to validating signaling checkpoints. However, it lacks a clear integration of advanced spatial or temporal dynamics that could further refine the understanding of B cell differentiation in the TME. The narrative is coherent but could benefit from explicitly linking each step to the overarching goal of identifying plasma cell vs. Breg differentiation pathways.",
+                    "tools_comment": "The tools recommended (e.g., SCENIC, CellPhoneDB) are robust and widely used but are not cutting-edge for TME-specific phenotype mapping. The workflow misses specialized tools like SpaPheno or scPER, which could provide deeper insights into spatially resolved or phenotype-specific signaling pathways. For example, SpaPheno could have been used to identify spatial biomarkers influencing B cell differentiation, and scPER could align cell states with differentiation outcomes.",
+                    "feasibility_comment": "The proposed experimental validation steps, including CRISPR-based genetic interventions and 3D co-culture models, are scientifically sound and feasible. However, the workflow could have included multiplex immunofluorescence (mIF) or spatial transcriptomics to validate spatial signaling interactions in situ, which are critical in the TME context. Overall, the validation plan is actionable but could be more comprehensive."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.7,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates strong logical rigor, transitioning seamlessly from defining the biological system to identifying critical signaling checkpoints. The inclusion of multi-omics approaches (transcriptomics, epigenomics, proteomics) and functional assays ensures a comprehensive understanding of B-cell fate determination. The integration of computational tools for pathway enrichment, regulatory network inference, and trajectory analysis further strengthens the scientific narrative. However, the workflow could benefit from explicitly addressing potential confounding factors, such as heterogeneity within the TME or inter-patient variability.",
+                    "tools_comment": "The workflow recommends robust mainstream tools (e.g., Monocle, SCENIC, GSEA) for computational analysis, which are appropriate for the task. However, it lacks the inclusion of cutting-edge, TME-specific tools like SpaPheno or scPER, which could provide deeper insights into spatial and phenotype-specific interactions. For example, SpaPheno could have been used to spatially resolve B-cell subtypes within the TME, and scPER could align cellular states with functional phenotypes. While the suggested tools are professional and reliable, the absence of these specialized algorithms limits the workflow's ability to achieve state-of-the-art phenotype mapping.",
+                    "feasibility_comment": "The proposed validation strategies, including CRISPR-Cas9 knockdowns, in vivo mouse models, and pharmacological manipulation, are scientifically sound and feasible. The use of tumor-bearing mouse models and co-culture systems ensures that the findings are relevant to the TME context. However, the workflow could have included more specific details on how to address potential challenges, such as off-target effects in CRISPR experiments or the scalability of pharmacological interventions. Overall, the validation plan is robust and actionable, with a clear path to hypothesis testing."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.2,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured, transitioning from data collection to computational analysis and experimental validation. It effectively integrates multi-omics data (scRNA-seq, epigenomics, proteomics) to explore B cell differentiation pathways. However, the narrative could be improved by explicitly linking each step to the specific biological question of plasma cell vs. Breg differentiation. For example, the rationale for including proteomics and epigenomics could be better tied to their roles in identifying signaling checkpoints.",
+                    "tools_comment": "The response recommends robust mainstream tools like DESeq2, edgeR, GSEA, and Cytoscape, which are suitable for general differential expression and pathway analysis. However, it lacks specialized tools tailored to TME-specific or phenotype-aware analyses, such as SpaPheno, scPER, or Scissor, which could provide deeper insights into spatial and functional heterogeneity of B cells in the TME. Incorporating such tools would elevate the workflow's precision and relevance to the task.",
+                    "feasibility_comment": "The proposed experimental validation steps, including CRISPR knockouts, in vitro differentiation assays, and in vivo studies, are scientifically sound and feasible. The inclusion of functional assays like cytokine production and antibody secretion adds translational value. However, the workflow could benefit from a more detailed discussion on how to prioritize candidate checkpoints for validation, given the likely high dimensionality of the data."
+                }
+            },
+            "model4": {
+                "logic": 9.5,
+                "tools": 8.8,
+                "feasibility": 9.2,
+                "rationale": {
+                    "logic_comment": "The workflow is highly logical and well-structured, transitioning seamlessly from in vivo sampling to multi-omics profiling, perturbation experiments, and in vivo validation. The inclusion of both mouse models and human datasets ensures translational relevance. The focus on specific B cell subpopulations and their differentiation pathways is scientifically coherent and aligns with the task objective. However, the workflow could benefit from a more explicit integration of spatial transcriptomics to directly link spatial niches with B cell fate decisions.",
+                    "tools_comment": "The response recommends robust mainstream tools like Monocle3 for pseudotime analysis, scRNA-seq, and scATAC-seq for transcriptional and epigenetic profiling, and Cytoscape/WGCNA for network analysis. While these are appropriate, the absence of cutting-edge, TME-specific tools such as SpaPheno or TiRank for spatial and phenotype mapping is a limitation. Incorporating tools like SpaPheno could enhance the identification of spatially resolved signaling checkpoints influencing B cell differentiation.",
+                    "feasibility_comment": "The proposed experimental design is highly feasible and actionable. The use of syngeneic mouse models, single-cell multi-omics, and ex vivo culture systems is standard in immunology research. The inclusion of genetic mouse models and pharmacological inhibitors for in vivo validation strengthens the translational potential. The plan to validate findings in human datasets and tumor biopsies further enhances its clinical relevance. However, the feasibility of multiplex immunofluorescence (e.g., CODEX) could be constrained by resource availability and technical expertise in some labs."
+                }
+            }
+        }
+    },
+    {
+        "id": 23,
+        "query": "I want to study the temporal logic of fibroblast activation (from quiescent to active states) during radiation-induced TME remodeling.",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.8,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions coherently from scRNA-seq analysis to spatial transcriptomics, cell type annotation, and validation via immunohistochemistry. The inclusion of temporal sampling and interaction analysis is scientifically sound for studying fibroblast activation. However, the workflow could benefit from explicitly linking the findings to tumor phenotypes such as survival or metastasis, which is critical for TME studies.",
+                    "tools_comment": "The tools recommended (Monocle, SCENIC, CellPhoneDB) are robust and widely used for trajectory analysis, regulatory network inference, and interaction analysis. However, the workflow lacks cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to directly associate cellular or spatial states with tumor phenotypes. Incorporating such tools would enhance the depth of phenotype mapping and improve the workflow's relevance to TME-specific research.",
+                    "feasibility_comment": "The proposed validation strategy using immunohistochemistry is feasible and aligns well with the dry-lab findings. However, the workflow could be strengthened by suggesting additional validation methods, such as multiplex immunofluorescence (mIF) for spatially resolved protein expression or functional assays like CRISPR screens to validate key regulatory pathways. These would provide more robust translational insights."
+                }
+            },
+            "model2": {
+                "logic": 9.5,
+                "tools": 8.5,
+                "feasibility": 9.0,
+                "rationale": {
+                    "logic_comment": "The workflow is logically rigorous and well-structured, transitioning seamlessly from experimental setup to data integration and clinical relevance. It captures the temporal dynamics of fibroblast activation in response to radiation, with clear steps for molecular profiling, functional assays, and computational modeling. The inclusion of co-culture and 3D models, as well as in vivo validation, strengthens the biological narrative. However, the workflow could benefit from explicitly linking the temporal logic modeling to specific tumor phenotypes, such as survival or metastasis, to enhance its translational impact.",
+                    "tools_comment": "The workflow recommends robust mainstream tools and approaches (e.g., RNA-seq, scRNA-seq, GSEA, pseudotime analysis) for molecular and computational analysis. However, it lacks mention of cutting-edge, TME-specific tools like SpaPheno, scPER, or TiRank, which are designed to map spatial or temporal phenotypes to tumor outcomes. Incorporating such tools would elevate the workflow's ability to connect fibroblast activation states with clinically relevant phenotypes.",
+                    "feasibility_comment": "The proposed validation methods, including gene knockdown/overexpression, pathway inhibition, and reporter assays, are scientifically sound and feasible. The use of patient-derived fibroblasts and tissues for clinical correlation is a strong point, ensuring translational relevance. However, the workflow could further emphasize the feasibility of integrating multi-omics data into a cohesive temporal model, as this step can be computationally intensive and resource-demanding."
+                }
+            },
+            "model3": {
+                "logic": 8.5,
+                "tools": 6.5,
+                "feasibility": 7.5,
+                "rationale": {
+                    "logic_comment": "The workflow is logically structured and transitions well from study preparation to experimental design, data collection, and validation. However, it lacks a clear focus on how the temporal dynamics of fibroblast activation will be quantitatively modeled or linked to specific tumor phenotypes. While the inclusion of temporal logic models is mentioned, the workflow does not specify how these models will be constructed or validated, leaving a gap in the scientific narrative.",
+                    "tools_comment": "The response does not recommend any cutting-edge, TME-specific tools such as SpaPheno, scPER, or TiRank, which are highly relevant for studying temporal and spatial dynamics in the TME. Instead, it relies on generic bioinformatics tools and standard assays (e.g., RNA-seq, qRT-PCR, Western blotting). While these are robust, they are insufficient for deep phenotype mapping or spatial analysis. The lack of advanced computational tools tailored to TME studies significantly lowers the score.",
+                    "feasibility_comment": "The proposed workflow is feasible but lacks specificity in the validation phase. While in vivo models and knockout/knockdown approaches are suggested, there is no mention of advanced validation techniques like multiplex immunofluorescence (mIF) or spatial transcriptomics, which are critical for studying fibroblast activation in the TME. Additionally, the workflow does not address potential challenges in translating in vitro findings to in vivo contexts, which could impact the translational value of the study."
+                }
+            },
+            "model4": {
+                "logic": 9.8,
+                "tools": 9.5,
+                "feasibility": 9.7,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates exceptional logical rigor, transitioning seamlessly from hypothesis generation to experimental design and computational modeling. The temporal framework is well-articulated, with clear phases (immediate, intermediate, late) that align with known biological processes in radiation-induced TME remodeling. The integration of multi-omics, spatial analysis, and functional validation ensures a comprehensive approach to dissecting fibroblast activation. The inclusion of both in vivo and in vitro systems, as well as computational modeling, strengthens the scientific narrative and ensures that the study addresses both descriptive and mechanistic questions.",
+                    "tools_comment": "The response recommends state-of-the-art tools tailored to the study of TME and fibroblast activation. Tools like PAGA, Monocle3, and Slingshot are well-suited for trajectory inference, while SCENIC is appropriate for regulatory network analysis. The inclusion of spatial tools like Visium and NanoString GeoMx DSP is highly relevant for resolving spatial niches. However, the response could have further strengthened its toolset by explicitly mentioning TME-specific tools like SpaPheno or TiRank, which are designed to link spatial and cellular states to phenotypes. Despite this minor omission, the tool selection is highly professional and appropriate for the task.",
+                    "feasibility_comment": "The proposed workflow is highly feasible and actionable, with clear experimental steps and validation strategies. The use of syngeneic mouse models with fibroblast-specific reporters ensures biological relevance, while the longitudinal sampling strategy captures dynamic changes over time. Functional validation through in vitro co-culture systems and in vivo genetic perturbations is well-designed to test causality. The inclusion of human relevance through patient biopsy correlation further enhances translational potential. The challenges and mitigations are thoughtfully addressed, demonstrating a deep understanding of potential pitfalls and how to overcome them."
+                }
+            }
+        }
+    },
+    {
+        "id": 24,
+        "query": "How can we infer the driving forces behind tumor \"phenotype switching\" when malignant cells are under intense selective pressure from immunotherapy?",
+        "evaluations": {
+            "model1": {
+                "logic": 8.5,
+                "tools": 7.5,
+                "feasibility": 8.0,
+                "rationale": {
+                    "logic_comment": "The workflow demonstrates a coherent progression from spatial transcriptomics to immune niche reconstruction, 3D interaction analysis, and computational immune contexture analysis. However, the narrative lacks a clear integration of these steps into a unified hypothesis-testing framework. For example, while immune niche reconstruction and 3D co-culture models are valuable, their connection to computational findings (e.g., ligand-receptor interactions) is not explicitly outlined. Additionally, the workflow does not fully address how phenotype switching under immunotherapy pressure will be quantitatively modeled or validated.",
+                    "tools_comment": "The tools recommended (e.g., CellPhoneDB, quanTIseq) are robust and widely used but are not cutting-edge or specifically tailored to TME-phenotype interactions. The absence of advanced tools like SpaPheno, scPER, or TiRank, which are designed to map spatial or cellular states to phenotypes, limits the workflow's ability to deeply interrogate phenotype switching mechanisms. For instance, SpaPheno could have been used to identify spatial biomarkers predictive of immune escape, and scPER could align cellular subtypes with therapy resistance phenotypes.",
+                    "feasibility_comment": "The proposed validation methods, including immune niche reconstruction in mice and 3D co-culture models, are scientifically sound and feasible. However, the workflow could benefit from more specific experimental designs, such as multiplex immunofluorescence (mIF) to spatially validate immune niches or CRISPR screens to identify key drivers of phenotype switching. While the validation steps are logical, they lack the depth needed to directly test the computational predictions or mechanistic hypotheses generated in earlier steps."
+                }
+            }
+        }
+    },
+    {
+        "id": 25,
+        "query": "Design a strategy to identify the evolutionary patterns of macrophage phenotypes between primary tumor sites and distant metastatic lesions.",
+        "evaluations": {}
+    },
+    {
+        "id": 26,
+        "query": "How would you quantify the \"turnover rate\" of different immune cell subpopulations in the TME and its contribution to the efficacy of checkpoint blockade?",
+        "evaluations": {}
+    },
+    {
+        "id": 27,
+        "query": "I want to study the \"bifurcation points\" in the development of Myeloid-Derived Suppressor Cells (MDSCs). How do we identify the genes determining their fate?",
+        "evaluations": {}
+    },
+    {
+        "id": 28,
+        "query": "Propose an analytical path to evaluate how treatment-induced \"Senescence-Associated Secretory Phenotypes (SASP)\" reshape the states of neighboring immune cells.",
+        "evaluations": {}
+    },
+    {
+        "id": 29,
+        "query": "How can RNA velocity principles be adapted to evaluate the evolutionary potential of different malignant clones within a single patient sample?",
+        "evaluations": {}
+    },
+    {
+        "id": 30,
+        "query": "I want to identify the cascade of signals that drive NK cell dysfunction in the TME. How should I construct the analytical workstream?",
+        "evaluations": {}
+    },
+    {
+        "id": 31,
+        "query": "How would you integrate scATAC-seq and scRNA-seq to identify the \"enhancer-promoter\" interaction networks driving tumor immune escape?",
+        "evaluations": {}
+    },
+    {
+        "id": 32,
+        "query": "Design a workflow to infer the contribution of post-transcriptional regulation (e.g., alternative splicing) to TME heterogeneity using multi-modal data.",
+        "evaluations": {}
+    },
+    {
+        "id": 33,
+        "query": "I want to analyze how the intratumoral microbiome reshapes the epigenetic landscape of local immune cells through specific metabolites.",
+        "evaluations": {}
+    },
+    {
+        "id": 34,
+        "query": "How can we evaluate the \"Cis\" and \"Trans\" regulatory effects of Somatic Copy Number Alterations (SCNAs) on immune infiltration patterns in the TME?",
+        "evaluations": {}
+    },
+    {
+        "id": 35,
+        "query": "Design a strategy to identify key pathways with uncoupled mRNA-protein expression levels in the TME to uncover translation-level dysregulation.",
+        "evaluations": {}
+    },
+    {
+        "id": 36,
+        "query": "How would you construct a cross-cell-type co-regulation model to analyze the metabolic dependencies between T cells and tumor cells?",
+        "evaluations": {}
+    },
+    {
+        "id": 37,
+        "query": "I want to identify the \"pioneer transcription factors\" that drive the architectural differences in the TME between immunotherapy responders and non-responders.",
+        "evaluations": {}
+    },
+    {
+        "id": 38,
+        "query": "How can Whole Exome Sequencing (WES) be integrated with scRNA-seq to predict the spatial presentation efficiency of tumor neoantigens?",
+        "evaluations": {}
+    },
+    {
+        "id": 39,
+        "query": "Propose a workflow to analyze how non-coding RNAs in the TME regulate immune cell activation through \"competitive endogenous RNA (ceRNA)\" networks.",
+        "evaluations": {}
+    },
+    {
+        "id": 40,
+        "query": "How can we build a probabilistic model to predict the systemic impact of a specific drug perturbation on the entire cell-cell communication network of the TME?",
+        "evaluations": {}
+    },
+    {
+        "id": 41,
+        "query": "Design a TME-based biomarker discovery pipeline specifically for predicting the long-term clinical benefit of PD-1 inhibitors in \"cold\" tumors.",
+        "evaluations": {}
+    },
+    {
+        "id": 42,
+        "query": "I have identified a novel macrophage subpopulation; propose a complete wet-lab validation plan to confirm its pro-angiogenic function in vivo and in vitro.",
+        "evaluations": {}
+    },
+    {
+        "id": 43,
+        "query": "How can computational modeling be used to screen for clinically viable drug combinations (e.g., chemotherapy + immunotherapy) based on TME signatures?",
+        "evaluations": {}
+    },
+    {
+        "id": 44,
+        "query": "Design a translational path to convert \"resistant cell signatures\" discovered at the single-cell level into standardized clinical IHC diagnostic markers.",
+        "evaluations": {}
+    },
+    {
+        "id": 45,
+        "query": "I want to develop a therapy targeting a specific pro-tumorigenic CAF subset. How would you evaluate its potential systemic off-target toxicity using public atlases?",
+        "evaluations": {}
+    },
+    {
+        "id": 46,
+        "query": "Propose a logic for using Patient-Derived Organoid (PDO) models to validate cell-cell communication mechanisms inferred from scRNA-seq.",
+        "evaluations": {}
+    },
+    {
+        "id": 47,
+        "query": "How can we construct a \"TME Risk Scoring System\" to predict postoperative recurrence, and what would the clinical validation strategy look like?",
+        "evaluations": {}
+    },
+    {
+        "id": 48,
+        "query": "For a newly discovered immune-suppressive target, design a CRISPR-screen validation workflow to confirm its function in an immunocompetent mouse model.",
+        "evaluations": {}
+    },
+    {
+        "id": 49,
+        "query": "How can we optimize the design of a Multiplex Immunofluorescence (mIF) antibody panel to capture the maximum information regarding TME spatial architecture?",
+        "evaluations": {}
+    },
+    {
+        "id": 50,
+        "query": "Design a pre-clinical research flow to evaluate the TME-remodeling effects and safety profile of a novel immune agonist in a \"cold\" tumor model.",
+        "evaluations": {}
+    }
+]
